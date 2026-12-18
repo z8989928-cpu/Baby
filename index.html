@@ -747,11 +747,11 @@
           <div class="stack" style="gap:10px;">
             <label style="font-size:12.5px;">
               <span class="muted">GitHub 用户名 / Owner（部署到 GitHub Pages 后可自动识别）</span>
-              <input type="text" id="gh-owner" placeholder="例如 leozhang" />
+              <input type="text" id="gh-owner" placeholder="例如 z8989928-cpu" />
             </label>
             <label style="font-size:12.5px;">
               <span class="muted">GitHub 仓库名 / Repo</span>
-              <input type="text" id="gh-repo" placeholder="例如 baby-guide" />
+              <input type="text" id="gh-repo" placeholder="例如 Baby" />
             </label>
             <label style="font-size:12.5px;">
               <span class="muted">分支名 (默认 main)</span>
@@ -1038,7 +1038,7 @@
     }
 
     function loadGhConfig() {
-      let cfg = { owner: '', repo: '', branch: 'main', token: '' };
+      let cfg = { owner: 'z8989928-cpu', repo: 'Baby', branch: 'main', token: '' };
       // Auto-detect owner & repo when hosted on https://<owner>.github.io/<repo>/
       if (location.hostname.endsWith('.github.io')) {
         cfg.owner = location.hostname.replace('.github.io', '');
