@@ -764,6 +764,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px;">
               <button class="btn btn-primary" id="btn-gh-save-push">💾 保存配置并推送到 GitHub</button>
               <button class="btn" id="btn-gh-pull">🔄 从 GitHub 拉取最新数据</button>
+              <button class="btn" id="btn-copy-magic">📲 复制夫妻手机免输绑定链接</button>
             </div>
             <div id="gh-status-msg" class="muted" style="font-size:12px;"></div>
           </div>
@@ -1049,6 +1050,17 @@
         const saved = JSON.parse(localStorage.getItem(LOCAL_GH_KEY) || '{}');
         cfg = Object.assign(cfg, saved);
       } catch (e) {}
+      // Support 1-click phone binding via URL fragment (#token=github_pat_...) without sending token to server
+      if (location.hash && location.hash.includes('token=')) {
+        const params = new URLSearchParams(location.hash.replace(/^#/, ''));
+        const urlTok = params.get('token');
+        if (urlTok) {
+          cfg.token = urlTok.trim();
+          try { localStorage.setItem(LOCAL_GH_KEY, JSON.stringify(cfg)); } catch (e) {}
+          try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+          setTimeout(() => showToast('✅ 手机云同步已一键绑定成功！'), 300);
+        }
+      }
       return cfg;
     }
 
@@ -1738,6 +1750,24 @@
       ghCfg.token = document.getElementById('gh-token').value.trim();
       localStorage.setItem(LOCAL_GH_KEY, JSON.stringify(ghCfg));
       await pullStateFromGitHub(false);
+    });
+
+    document.getElementById('btn-copy-magic').addEventListener('click', async () => {
+      const owner = document.getElementById('gh-owner').value.trim() || 'z8989928-cpu';
+      const repo = document.getElementById('gh-repo').value.trim() || 'Baby';
+      const tok = document.getElementById('gh-token').value.trim() || ghCfg.token;
+      if (!tok) {
+        showToast('请先填入并保存 Token 后再生成手机绑定链接');
+        return;
+      }
+      const magicUrl = `https://${owner}.github.io/${repo}/#token=${encodeURIComponent(tok)}`;
+      try {
+        await navigator.clipboard.writeText(magicUrl);
+        document.getElementById('gh-status-msg').textContent = '📲 已复制夫妻手机免输绑定链接！微信发给自己和老婆点开一次即可自动绑定双端云同步（切勿发到公开群）。';
+        showToast('已复制手机一键绑定链接');
+      } catch (e) {
+        document.getElementById('gh-status-msg').textContent = '📲 请手动复制此绑定链接发到手机打开：' + magicUrl;
+      }
     });
 
     // Export & Import JSON backup
