@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#e11d48" />
+  <title>准妈妈全孕期营养·禁忌·产检管家（2026–2027）</title>
+  <style>
+    :root {
+      --bg: #fdfaf8;
+      --bg-subtle: #f6f1ed;
+      --card: #ffffff;
+      --border: #ebe3dc;
+      --text: #1f1c1a;
+      --muted: #6e655f;
+      --primary: #d9385a;
+      --primary-soft: #fdecef;
+      --primary-ink: #9f1c38;
+      --green: #15803d;
+      --green-soft: #dcfce7;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --red: #b91c1c;
+      --red-soft: #fee2e2;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+      --blue: #1d4ed8;
+      --blue-soft: #dbeafe;
+      --shadow: 0 2px 10px rgba(31, 28, 26, 0.05);
+      --radius: 14px;
+    }
+    html.dark {
+      --bg: #131214;
+      --bg-subtle: #1c1a1e;
+      --card: #211f24;
+      --border: #332f38;
+      --text: #f5f2f0;
+      --muted: #a69e98;
+      --primary: #f45d7d;
+      --primary-soft: rgba(244, 93, 125, 0.16);
+      --primary-ink: #ff9eb3;
+      --green: #4ade80;
+      --green-soft: rgba(74, 222, 128, 0.15);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.16);
+      --red: #f87171;
+      --red-soft: rgba(248, 113, 113, 0.16);
+      --purple: #c4b5fd;
+      --purple-soft: rgba(196, 181, 253, 0.16);
+      --blue: #60a5fa;
+      --blue-soft: rgba(96, 165, 250, 0.16);
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 80px;
+    }
+    .container { max-width: 1060px; margin: 0 auto; padding: 16px 14px 32px; }
+    @media (min-width: 640px) { .container { padding: 24px 24px 48px; } body { padding-bottom: 24px; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 640px) { .card { padding: 20px; } }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.35; }
+    p { margin: 0; }
+    .muted { color: var(--muted); }
+    .num { font-variant-numeric: tabular-nums; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+    .b-primary { background: var(--primary-soft); color: var(--primary); }
+    .b-red { background: var(--red-soft); color: var(--red); }
+    .b-amber { background: var(--amber-soft); color: var(--amber); }
+    .b-green { background: var(--green-soft); color: var(--green); }
+    .b-purple { background: var(--purple-soft); color: var(--purple); }
+    .b-blue { background: var(--blue-soft); color: var(--blue); }
+    .b-subtle { background: var(--bg-subtle); color: var(--muted); border: 1px solid var(--border); }
+
+    /* Top Header & Nav */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .btn:hover { border-color: var(--primary); }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+    /* Tabs */
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(217, 56, 90, 0.25);
+    }
+
+    /* Mobile Bottom Tab Bar */
+    .mobile-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    }
+    @media (min-width: 640px) { .mobile-dock { display: none; } }
+    .dock-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      padding: 4px 2px;
+      cursor: pointer;
+    }
+    .dock-btn .ico { font-size: 16px; line-height: 1.1; }
+    .dock-btn.active { color: var(--primary); }
+
+    /* Grids & Layouts */
+    .stack { display: flex; flex-direction: column; gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    @media (min-width: 720px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    /* Progress Bar */
+    .pbar {
+      width: 100%;
+      height: 10px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .pfill {
+      height: 100%;
+      background: linear-gradient(90deg, #f43f5e, #e11d48);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Alert boxes */
+    .alert {
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+    }
+    .alert-red { background: var(--red-soft); border-color: rgba(185, 28, 28, 0.3); }
+    .alert-amber { background: var(--amber-soft); border-color: rgba(180, 83, 9, 0.3); }
+    .alert-green { background: var(--green-soft); border-color: rgba(21, 128, 61, 0.3); }
+
+    /* Inputs */
+    input[type="text"], input[type="search"], input[type="number"], input[type="date"], input[type="password"], select, textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--primary); }
+
+    /* Filter chips */
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 740px; font-size: 12.5px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--bg-subtle); color: var(--muted); font-weight: 600; white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(217, 56, 90, 0.03); }
+    .hl-col { background: var(--primary-soft) !important; font-weight: 700; color: var(--primary); }
+
+    .hidden { display: none !important; }
+
+    /* Food safety cards */
+    .food-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      background: var(--card);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .food-card.lv-ban { border-left: 4px solid var(--red); }
+    .food-card.lv-herb { border-left: 4px solid var(--purple); }
+    .food-card.lv-limit { border-left: 4px solid var(--amber); }
+    .food-card.lv-safe { border-left: 4px solid var(--green); }
+
+    /* Checkup item */
+    .check-card {
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 16px;
+      background: var(--card);
+      transition: opacity 0.2s;
+    }
+    .check-card.done { opacity: 0.72; background: var(--bg-subtle); }
+    .toast {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 99;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--text);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast">已保存</div>
+
+  <div class="container">
+    <!-- Top Header -->
+    <div class="topbar">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <h1 style="font-size:20px;">准妈妈全孕期营养·禁忌·产检管家</h1>
+          <span class="badge b-primary">28岁 · 专属定制版</span>
+          <span id="sync-pill" class="badge b-subtle">本地已保存</span>
+        </div>
+        <p class="muted" style="font-size:12.5px;margin-top:3px;">
+          末次月经 <strong>2026-11-09 (周一)</strong> · 预产期 <strong>2027-08-16 (周一 · 丁未羊年)</strong> · 2023版中国DRIs标准
+        </p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="btn btn-sm" id="btn-ics-top" title="导入手机苹果日历/系统日历">📅 导出产检日历(.ics)</button>
+        <button class="btn btn-sm" id="btn-theme" title="切换深浅色">🌗</button>
+      </div>
+    </div>
+
+    <!-- Desktop/Tablet Tab Navigation -->
+    <nav class="nav-tabs" id="top-tabs">
+      <button class="tab-btn active" data-tab="overview">🏠 今日总览</button>
+      <button class="tab-btn" data-tab="taboo">🚫 孕妇不能吃什么 (56项速查)</button>
+      <button class="tab-btn" data-tab="supplement">💊 天维美拆解 &amp; 29项营养素</button>
+      <button class="tab-btn" data-tab="calendar">📅 孕检日历 (13次)</button>
+      <button class="tab-btn" data-tab="weight">⚖️ 58.4kg 体重管理</button>
+      <button class="tab-btn" data-tab="sync">☁️ GitHub 云同步</button>
+    </nav>
+
+    <!-- ================= TAB 1: OVERVIEW ================= -->
+    <section id="tab-overview" class="tab-panel stack">
+      <!-- Hero Live Progress Card -->
+      <div class="card stack">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;">
+          <div>
+            <div class="muted" style="font-size:12px;">今日实时孕周（自动随日期更新）</div>
+            <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:2px;">
+              <span id="hero-ga" class="num" style="font-size:28px;font-weight:800;color:var(--primary);">孕 5 周 + 4 天</span>
+              <span id="hero-stage" class="badge b-primary">孕早期 · 神经管闭合关键期</span>
+            </div>
+            <p id="hero-baby-size" class="muted" style="font-size:13px;margin-top:4px;"></p>
+          </div>
+          <div style="text-align:right;">
+            <div class="muted" style="font-size:12px;">距离预产期 2027-08-16</div>
+            <div id="hero-countdown" class="num" style="font-size:22px;font-weight:700;">还有 241 天</div>
+            <div id="hero-pct" class="muted num" style="font-size:12px;">已完成全孕期 13.9%</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="pbar"><div id="hero-bar" class="pfill" style="width:14%"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:11.5px;margin-top:5px;" class="muted num">
+            <span>2026-11-09 末次月经</span>
+            <span>2027-02-15 孕中期(14w)</span>
+            <span>2027-05-24 孕晚期(28w)</span>
+            <span>2027-08-16 预产期(40w)</span>
+          </div>
+        </div>
+
+        <!-- Spring Festival Urgent Alert -->
+        <div class="alert alert-red" style="display:flex;gap:10px;align-items:flex-start;">
+          <span class="badge b-red" style="margin-top:2px;">最高预警</span>
+          <div style="font-size:13px;">
+            <strong>NT超声时间窗（2027-01-25～02-14）正撞 2027年春节长假（2月5日除夕～2月13日）！</strong><br/>
+            NT 超过 13⁺⁶ 周即无法补做。请在 <strong>12月28日（孕7周）照完首次B超确认胎心胎芽后、最迟 1月4日</strong> 立即预约春节前的 NT 号，锁定 <strong>2027年2月1日（周一，孕12⁺⁰周）</strong> 完成检查，给节前留出3天复查缓冲！
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile + Supplement Snapshot Grid -->
+      <div class="grid-2">
+        <!-- Personal Profile Card -->
+        <div class="card stack" style="gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h3 style="font-size:15px;">👩 准妈妈健康档案与体质优势</h3>
+            <button class="btn btn-sm" onclick="switchTab('weight')">修改身高/体重</button>
+          </div>
+          <div class="grid-4" style="gap:8px;">
+            <div class="alert" style="padding:9px 10px;">
+              <div class="muted" style="font-size:11.5px;">年龄</div>
+              <div class="num" style="font-weight:700;font-size:15px;">28 岁</div>
+            </div>
+            <div class="alert" style="padding:9px 10px;">
+              <div class="muted" style="font-size:11.5px;">当前体重</div>
+              <div id="ov-weight" class="num" style="font-weight:700;font-size:15px;">58.4 kg</div>
+            </div>
+            <div class="alert" style="padding:9px 10px;">
+              <div class="muted" style="font-size:11.5px;">孕前 BMI</div>
+              <div id="ov-bmi" class="num" style="font-weight:700;font-size:15px;">22.0 正常</div>
+            </div>
+            <div class="alert" style="padding:9px 10px;">
+              <div class="muted" style="font-size:11.5px;">全孕期目标增重</div>
+              <div id="ov-gain" class="num" style="font-weight:700;font-size:15px;color:var(--primary);">8～14 kg</div>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="badge b-green">✓ 无乳糖不耐受（纯牛奶补钙超顺畅）</span>
+            <span class="badge b-green">✓ 无海鲜过敏（低汞海鱼虾补硒/蛋白）</span>
+            <span class="badge b-green">✓ 非素食（红肉蛋黄补胆碱/血红素铁）</span>
+            <span class="badge b-green">✓ 无甲功/贫血病史</span>
+          </div>
+          <p class="muted" style="font-size:12.5px;">
+            💡 <strong>饮食优势总结</strong>：没有常见忌口限制！配合昨天买的 <strong>天维美孕妇复合维生素+DHA</strong>，日常只需盯紧<strong>“早晚喝奶补钙 + 每天吃全蛋补胆碱 + 严防生冷/李斯特菌/高汞鱼/药材踩雷”</strong>即可。
+          </p>
+        </div>
+
+        <!-- Today's Daily Checklist & Supplement Summary -->
+        <div class="card stack" style="gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h3 style="font-size:15px;">✅ 今日核心营养打卡（针对天维美定制）</h3>
+            <span id="today-date-label" class="muted num" style="font-size:12px;"></span>
+          </div>
+          <div id="habit-list" class="stack" style="gap:7px;"></div>
+          <div class="alert alert-amber" style="font-size:12px;padding:9px 11px;">
+            ⚠️ <strong>天维美服用铁律</strong>：每天仅 <strong>1粒</strong>，务必<strong>随午餐或晚餐吞服</strong>（含27mg铁，空腹吃易反胃），且与喝牛奶间隔 <strong>2小时</strong>；<strong>严禁再额外吃叶酸片、维D3、铁剂或DHA！</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Next Checkup + Top Red Lines Preview -->
+      <div class="grid-2">
+        <div class="card stack" style="gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h3 style="font-size:15px;">🏥 近期下一站产检</h3>
+            <button class="btn btn-sm" onclick="switchTab('calendar')">查看全部13次 →</button>
+          </div>
+          <div id="next-checkup-box"></div>
+        </div>
+
+        <div class="card stack" style="gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h3 style="font-size:15px;">🚫 准爸爸必记“一口别碰”高危榜</h3>
+            <button class="btn btn-sm btn-primary" onclick="switchTab('taboo')">查56种食物能不能吃 →</button>
+          </div>
+          <div style="font-size:12.5px;display:grid;gap:6px;">
+            <div>🔴 <strong>酒类与隐形酒</strong>：所有酒、<strong>酒酿/醪糟圆子</strong>、醉虾醉蟹、酒心糖。</div>
+            <div>🔴 <strong>生食与半熟</strong>：刺身生腌、<strong>溏心蛋/温泉蛋</strong>、七分熟牛排、火锅未涮透肥牛毛肚。</div>
+            <div>🔴 <strong>冰箱李斯特菌</strong>：<strong>冷藏隔夜直接冷吃的卤味熟食/凉菜/切盒水果</strong>、未灭菌生奶软奶酪（剩菜必须回锅滚烫 ≥75℃）。</div>
+            <div>🟣 <strong>长辈煲汤药材雷区</strong>：藏红花、益母草、当归、山楂浓茶、<strong>大量生薏米水</strong>、桂圆干、人参鹿茸。</div>
+            <div>🟠 <strong>天维美叠加严控</strong>：<strong>猪肝/鸡肝</strong>（孕早不吃，防维A致畸）、<strong>大量海带</strong>（防总碘破 500μg 上限）。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 2: FOOD TABOO ENCYCLOPEDIA ================= -->
+    <section id="tab-taboo" class="tab-panel hidden stack">
+      <div class="card stack" style="gap:12px;">
+        <div>
+          <h2 style="font-size:17px;">🚫 孕妇饮食禁忌与红黑榜大百科（买菜·点外卖·赴宴随手查）</h2>
+          <p class="muted" style="font-size:12.5px;margin-top:3px;">
+            结合老婆<strong>无海鲜过敏、无乳糖不耐受、正在服用天维美复维+DHA</strong>的实际状况定制。输入任意食物名称即可秒查能不能吃！
+          </p>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <div style="flex:1;min-width:240px;">
+            <input type="search" id="food-search" placeholder="🔍 输入食物秒查：如 螃蟹、小龙虾、火锅、酒酿、猪肝、海带、奶茶、山楂、薏米、冰淇淋..." />
+          </div>
+        </div>
+
+        <div class="chips" id="food-cat-chips">
+          <button class="chip active" data-fcat="all">全部 (56项)</button>
+          <button class="chip" data-fcat="ban">🔴 绝对禁碰 (一口别吃)</button>
+          <button class="chip" data-fcat="herb">🟣 滋补药材/茶饮黑名单</button>
+          <button class="chip" data-fcat="limit">🟠 严格限量 (含天维美特别提醒)</button>
+          <button class="chip" data-fcat="safe">🟢 辟谣其实能吃 (附安全吃法)</button>
+        </div>
+      </div>
+
+      <!-- Practical Dining Out Survival Rules -->
+      <div class="grid-3">
+        <div class="alert alert-red" style="font-size:12.5px;">
+          <strong>🧊 厨房头号杀手：李斯特菌防范</strong><br/>
+          孕妇感染率是常人10~20倍，4℃冰箱冷藏照样繁殖，可穿透胎盘致流产！<strong>铁律：生熟菜板刀具分开；冰箱剩菜、卤味、火腿肠绝不冷吃，必须彻底加热至滚烫 ≥75℃；不买外面切好的果切盒。</strong>
+        </div>
+        <div class="alert alert-amber" style="font-size:12.5px;">
+          <strong>🍲 下馆子 / 点火锅 / 点奶茶保命法则</strong><br/>
+          吃火锅选<strong>番茄/菌菇清汤锅</strong>，肉卷毛肚虾滑<strong>全熟再夹</strong>（别用夹生肉的筷子直接入口防弓形虫）；奶茶店避开浓茶底（一杯霸王茶姬/港式奶茶咖啡因常达130~200mg），改点无咖啡因鲜奶饮品或白开水。
+        </div>
+        <div class="alert alert-green" style="font-size:12.5px;">
+          <strong>💊 吃着“天维美”要特别少吃的2样</strong><br/>
+          ① <strong>动物肝脏</strong>（猪肝/鹅肝含超高视黄醇维A，孕早不吃，孕中晚每月最多1~2次每次2薄片）；<br/>
+          ② <strong>大量海带</strong>（天维美含150μg碘+家用碘盐已够250μg，狂吃海带易超孕妇500μg碘上限）。
+        </div>
+      </div>
+
+      <div id="food-grid" class="grid-2"></div>
+    </section>
+
+    <!-- ================= TAB 3: SUPPLEMENT & 29 NUTRIENTS ================= -->
+    <section id="tab-supplement" class="tab-panel hidden stack">
+      <!-- Nature Made Breakdown Card -->
+      <div class="card stack" style="gap:14px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px;">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <h2 style="font-size:17px;">💊 已购补剂深度拆解：天维美 Nature Made 孕妇复维 + DHA（橙子味 150粒）</h2>
+              <span class="badge b-green">USP认证 · 1天1粒够吃5个月</span>
+            </div>
+            <p class="muted" style="font-size:12.5px;margin-top:4px;">
+              这瓶选得非常省心！1粒软胶囊同时包揽了<strong>叶酸、DHA、铁、维D3、锌及全套B族</strong>。以下是对照《中国居民膳食营养素参考摄入量 2023版》算出的<strong>精准盈余与缺口清单</strong>：
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="alert alert-green" style="font-size:12.5px;">
+            <div style="font-weight:700;font-size:13.5px;margin-bottom:4px;">✅ 已100%包圆（严禁重复买补剂！）</div>
+            <ul style="margin:0;padding-left:16px;display:grid;gap:4px;">
+              <li><strong>叶酸 800 μg</strong>（1330 μg DFE）：已足量且近1000μg上限，<strong>停掉所有单方叶酸片！</strong></li>
+              <li><strong>DHA 200 mg</strong>：已达标，<strong>不用再买藻油DHA</strong>（每周吃1-2次海鱼即可）。</li>
+              <li><strong>铁 27 mg</strong>：覆盖早(18)/中(25)/晚(29mg)，<strong>切勿私自加补铁剂！</strong></li>
+              <li><strong>维D3 1000 IU (25μg)</strong>：冬季完全够用，<strong>不用再买维D3滴剂！</strong></li>
+              <li><strong>维A 770 μg</strong>：100%安全植物β-胡萝卜素（非视黄醇，无致畸蓄积风险）。</li>
+              <li><strong>锌 11 mg + 全套B1/B2/B3/B6/B12/维E/维K</strong>：全部一粒达标。</li>
+            </ul>
+          </div>
+
+          <div class="alert alert-red" style="font-size:12.5px;">
+            <div style="font-weight:700;font-size:13.5px;margin-bottom:4px;">🍽️ 这瓶最缺的 3 样（必须靠每天吃饭补！）</div>
+            <ul style="margin:0;padding-left:16px;display:grid;gap:5px;">
+              <li><strong>① 钙仅含 150 mg（还差 650 mg！）</strong><br/>老婆无乳糖不耐受：<strong>每天早晚各1杯纯牛奶/无糖酸奶（共400~500mL ≈ 500mg钙）+ 1块豆腐/绿叶菜</strong>即可纯食补齐！孕中晚若喝奶少或腿抽筋，睡前再单补 300~500mg 柠檬酸钙。</li>
+              <li><strong>② 胆碱含 0 mg（还差 450~500 mg！）</strong><br/>胎儿脑海马体记忆核心！<strong>每天必吃 1~2 个全熟鸡蛋（蛋黄1个≈140mg胆碱，别丢蛋黄！）</strong> + 瘦肉鱼虾豆制品。</li>
+              <li><strong>③ 镁仅 45 mg（差300mg）&amp; 硒 0 μg（差65μg）</strong><br/>每天一小把原味坚果 + 杂粮饭 + 深绿叶菜 + 每周2~3次全熟海鲜鱼虾完美补齐！</li>
+            </ul>
+          </div>
+
+          <div class="alert alert-amber" style="font-size:12.5px;">
+            <div style="font-weight:700;font-size:13.5px;margin-bottom:4px;">⏰ 黄金服用时间表（防反胃·铁钙不打架）</div>
+            <div style="display:grid;gap:6px;margin-top:4px;">
+              <div>🌅 <strong>早餐</strong>：牛奶 250mL + 全熟鸡蛋 1~2个 + 全麦主食果蔬（补钙+胆碱）</div>
+              <div>☀️ <strong>午餐或晚餐（随餐/餐后立刻）</strong>：<strong>温水吞服 1 粒天维美软胶囊</strong> + 瘦肉/海鱼 + 彩椒西兰花维C菜（维C助27mg铁吸收，随餐防胃胀恶心，且与早晚牛奶隔开＞2小时！）</div>
+              <div>🌙 <strong>加餐/睡前1.5h</strong>：无糖酸奶或温牛奶 200~250mL + 一小把原味坚果（补足剩余钙与镁，助眠防夜里抽筋）</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 29 Nutrients Full Reference Table -->
+      <div class="card stack" style="gap:12px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <div>
+            <h3 style="font-size:16px;">📊 全孕期 29 项营养素精准摄入总表（2023版中国DRIs + 天维美抵扣后缺口）</h3>
+            <p class="muted" style="font-size:12px;margin-top:2px;">点击切换高亮阶段或分类筛选，清晰查看每天还要从食物吃多少</p>
+          </div>
+          <div style="min-width:220px;">
+            <input type="search" id="nut-search" placeholder="搜索营养素（如 铁、钙、胆碱、DHA）" />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;">
+          <div class="chips" id="nut-cat-chips">
+            <button class="chip active" data-ncat="all">全部 (29项)</button>
+            <button class="chip" data-ncat="macro">能量与宏量 (7)</button>
+            <button class="chip" data-ncat="mineral">矿物质 (10)</button>
+            <button class="chip" data-ncat="vitamin">维生素与脑营养 (12)</button>
+          </div>
+          <div class="chips" id="nut-tri-chips">
+            <button class="chip active" data-ntri="t1">高亮孕早期</button>
+            <button class="chip" data-ntri="t2">高亮孕中期</button>
+            <button class="chip" data-ntri="t3">高亮孕晚期</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>营养素</th>
+                <th>孕早期<br/><span style="font-weight:400">0–13⁺⁶周</span></th>
+                <th>孕中期<br/><span style="font-weight:400">14–27⁺⁶周</span></th>
+                <th>孕晚期<br/><span style="font-weight:400">28–40周</span></th>
+                <th>天维美 1粒含</th>
+                <th>安全红线 (UL)</th>
+                <th>饮食还需怎么吃（专属方案）</th>
+              </tr>
+            </thead>
+            <tbody id="nut-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Daily Kitchen Food Portions -->
+      <div class="card stack" style="gap:12px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+          <div>
+            <h3 style="font-size:16px;">🥗 落地到厨房：每日生重食材份量（《中国孕期妇女膳食指南 2022》）</h3>
+            <p class="muted" style="font-size:12px;">孕早期不追求多吃，孕吐重时每天保底吃够 ≥130g 碳水（约3.5两生米面）防饥饿性酮症即可</p>
+          </div>
+          <div class="chips" id="portion-chips">
+            <button class="chip active" data-ptri="t1">孕早期 (当前)</button>
+            <button class="chip" data-ptri="t2">孕中期 (+250kcal)</button>
+            <button class="chip" data-ptri="t3">孕晚期 (+400kcal)</button>
+          </div>
+        </div>
+        <div id="portion-cards" class="grid-4"></div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 4: PRENATAL CHECKUP CALENDAR ================= -->
+    <section id="tab-calendar" class="tab-panel hidden stack">
+      <div class="card stack" style="gap:12px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <div>
+            <h2 style="font-size:17px;">📅 2026–2027 专属孕检日历（13次全周期排期 · 已避开法定节假日）</h2>
+            <p class="muted" style="font-size:12.5px;margin-top:2px;">
+              勾选即可记录已完成产检，支持填写每次B超数据或医生嘱咐；点击右侧按钮可一键导入手机苹果日历提醒。
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <span class="badge b-primary num" id="cal-progress-badge">已完成 0 / 13</span>
+            <button class="btn btn-primary btn-sm" id="btn-ics-cal">📲 下载 .ics 导入手机日历</button>
+          </div>
+        </div>
+
+        <div class="chips" id="cal-chips">
+          <button class="chip active" data-cstage="all">全部产检 (13次)</button>
+          <button class="chip" data-cstage="t1">孕早期 (0–13⁺⁶周)</button>
+          <button class="chip" data-cstage="t2">孕中期 (14–27⁺⁶周)</button>
+          <button class="chip" data-cstage="t3">孕晚期 (28–41周)</button>
+        </div>
+      </div>
+
+      <div id="checkup-list" class="stack"></div>
+
+      <!-- NIPT vs Tang Screening + Emergency Signals -->
+      <div class="grid-2">
+        <div class="card stack" style="gap:8px;font-size:12.5px;">
+          <h3 style="font-size:15px;">🧬 28岁选择题：唐氏筛查 vs 无创DNA (NIPT)</h3>
+          <p>老婆 28 岁（＜35岁低危年龄），孕11～20周可在两种方案中二选一：</p>
+          <div class="alert">
+            <strong>方案A（基础医保方案）</strong>：12周 NT超声 + 早期/中期血清唐筛。费用低或免费，检出率约 70%～85%，但假阳性率约 5%（偶有临界风险虚惊需进一步查无创）。
+          </div>
+          <div class="alert alert-green">
+            <strong>方案B（省心升级方案）</strong>：12周 NT超声 + 12周起抽血做<strong>无创DNA（NIPT）</strong>。自费约1200～2400元，对21/18/13三体检出率 ＞99%、假阳性极低。<strong>注意：无论选不选无创，12周 NT 超声都必须做！</strong>
+          </div>
+        </div>
+
+        <div class="card stack" style="gap:8px;font-size:12.5px;border-color:rgba(185,28,28,0.35);">
+          <h3 style="font-size:15px;color:var(--red);">🚨 急诊红灯信号（切勿等产检日，立刻去医院！）</h3>
+          <div class="alert alert-red">
+            <strong>孕早期（现在～13⁺⁶周）</strong>：鲜红色阴道出血或出血量近月经量；单侧或下腹剧烈撕裂痛（警惕宫外孕）；连续24小时剧吐滴水不进、尿色深黄乏力（防酮症酸中毒）。
+          </div>
+          <div class="alert alert-red">
+            <strong>孕中晚期（14周后）</strong>：阴道流液怀疑<strong>破水（立即平躺垫高臀部打车/120去医院！）</strong>；任何阴道出血；28周后 2小时胎动＜6~10次或较平时骤减50%；剧烈头痛眼花/血压≥140/90；发烧≥38℃或37周前规律宫缩。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 5: 58.4KG WEIGHT TRACKER ================= -->
+    <section id="tab-weight" class="tab-panel hidden stack">
+      <div class="grid-2">
+        <div class="card stack" style="gap:12px;">
+          <div>
+            <h2 style="font-size:17px;">⚖️ 58.4kg 专属孕期体重管理（国家标准 WS/T 801—2022）</h2>
+            <p class="muted" style="font-size:12.5px;margin-top:2px;">
+              确认或微调老婆的身高与孕前基准体重，系统自动生成全孕期40周安全增重走廊曲线
+            </p>
+          </div>
+          <div class="grid-3">
+            <label style="font-size:12px;">
+              <span class="muted">身高 (cm)</span>
+              <input type="number" id="inp-height" min="140" max="195" step="0.5" value="163" />
+            </label>
+            <label style="font-size:12px;">
+              <span class="muted">孕前基准体重 (kg)</span>
+              <input type="number" id="inp-preweight" min="35" max="125" step="0.1" value="58.4" />
+            </label>
+            <label style="font-size:12px;">
+              <span class="muted">日常活动量</span>
+              <select id="inp-pal">
+                <option value="1700">轻体力 (办公/居家)</option>
+                <option value="2000">中等体力 (常走动)</option>
+              </select>
+            </label>
+          </div>
+          <div id="weight-summary-box" class="alert alert-green" style="font-size:12.5px;"></div>
+        </div>
+
+        <!-- Add Weekly Weight Log -->
+        <div class="card stack" style="gap:12px;">
+          <div>
+            <h3 style="font-size:16px;">📝 记录每周晨起空腹体重</h3>
+            <p class="muted" style="font-size:12px;margin-top:2px;">建议每周固定一天（如每周一早晨排尿后、穿轻薄内衣）称重打卡</p>
+          </div>
+          <div class="grid-2" style="gap:10px;">
+            <label style="font-size:12px;">
+              <span class="muted">测量日期</span>
+              <input type="date" id="log-date" />
+            </label>
+            <label style="font-size:12px;">
+              <span class="muted">体重 (kg)</span>
+              <input type="number" id="log-weight" step="0.1" min="35" max="140" placeholder="例如 58.6" />
+            </label>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <input type="text" id="log-note" placeholder="备注（可选，如：孕吐轻微、食欲恢复）" />
+            <button class="btn btn-primary" id="btn-add-weight" style="white-space:nowrap;">+ 记录</button>
+          </div>
+          <div id="weight-log-list" style="max-height:155px;overflow-y:auto;display:grid;gap:6px;font-size:12.5px;"></div>
+        </div>
+      </div>
+
+      <!-- SVG Trajectory Chart -->
+      <div class="card stack" style="gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <h3 style="font-size:15px;">📈 全孕期 0–40 周安全增重走廊曲线（绿区为国家标准推荐区间）</h3>
+          <span class="muted" style="font-size:12px;">红点连线 = 实测打卡体重</span>
+        </div>
+        <div id="weight-chart-wrap" style="width:100%;overflow-x:auto;"></div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 6: GITHUB CLOUD SYNC ================= -->
+    <section id="tab-sync" class="tab-panel hidden stack">
+      <div class="card stack" style="gap:14px;">
+        <div>
+          <h2 style="font-size:17px;">☁️ GitHub 云端同步后端（夫妻双手机 / 电脑实时共享数据）</h2>
+          <p class="muted" style="font-size:12.5px;margin-top:4px;">
+            本页面部署到你的 GitHub Pages 后即可全网在线访问。默认所有打卡会自动保存在当前设备浏览器；配置下方 <strong>GitHub 仓库 Token</strong> 后，你的产检打卡、产检笔记、身高与每周体重记录将直接读写你 GitHub 仓库里的 <code>data/state.json</code>（无需任何第三方服务器，数据100%掌握在你自己 GitHub 账号里！）。
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="stack" style="gap:10px;">
+            <label style="font-size:12.5px;">
+              <span class="muted">GitHub 用户名 / Owner（部署到 GitHub Pages 后可自动识别）</span>
+              <input type="text" id="gh-owner" placeholder="例如 leozhang" />
+            </label>
+            <label style="font-size:12.5px;">
+              <span class="muted">GitHub 仓库名 / Repo</span>
+              <input type="text" id="gh-repo" placeholder="例如 baby-guide" />
+            </label>
+            <label style="font-size:12.5px;">
+              <span class="muted">分支名 (默认 main)</span>
+              <input type="text" id="gh-branch" value="main" />
+            </label>
+            <label style="font-size:12.5px;">
+              <span class="muted">GitHub Fine-grained Personal Access Token（仅保存在本机浏览器，绝不外传）</span>
+              <input type="password" id="gh-token" placeholder="github_pat_xxxxxxxx..." />
+            </label>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px;">
+              <button class="btn btn-primary" id="btn-gh-save-push">💾 保存配置并推送到 GitHub</button>
+              <button class="btn" id="btn-gh-pull">🔄 从 GitHub 拉取最新数据</button>
+            </div>
+            <div id="gh-status-msg" class="muted" style="font-size:12px;"></div>
+          </div>
+
+          <div class="stack" style="gap:10px;">
+            <div class="alert" style="font-size:12.5px;">
+              <strong>🔑 如何 1 分钟获取安全的 GitHub Token？</strong>
+              <ol style="margin:6px 0 0;padding-left:18px;display:grid;gap:4px;">
+                <li>登录 GitHub → 右上角头像 <strong>Settings</strong> → 最底部左侧 <strong>Developer settings</strong></li>
+                <li>点击 <strong>Personal access tokens</strong> → <strong>Fine-grained tokens</strong> → <strong>Generate new token</strong></li>
+                <li><strong>Repository access</strong> 选择 <em>Only select repositories</em> 并勾选你部署本网页的仓库</li>
+                <li>展开 <strong>Repository permissions</strong> → 找到 <strong>Contents</strong> 设为 <strong>Read and write</strong> → 生成并粘贴到左侧（勾选保存后每次打钩自动同步云端！老婆手机打开网页会自动读取最新数据！）</li>
+              </ol>
+            </div>
+
+            <div class="alert" style="font-size:12.5px;">
+              <strong>📦 免 Token 离线备份 / 微信传输导入导出</strong>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+                <button class="btn btn-sm" id="btn-export-json">⬇️ 导出备份 JSON</button>
+                <label class="btn btn-sm" style="cursor:pointer;">
+                  ⬆️ 导入 JSON 备份
+                  <input type="file" id="inp-import-json" accept="application/json" style="display:none;" />
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Mobile Fixed Bottom Navigation -->
+  <nav class="mobile-dock" id="mobile-tabs">
+    <button class="dock-btn active" data-tab="overview"><span class="ico">🏠</span><span>总览</span></button>
+    <button class="dock-btn" data-tab="taboo"><span class="ico">🚫</span><span>不能吃</span></button>
+    <button class="dock-btn" data-tab="supplement"><span class="ico">💊</span><span>营养素</span></button>
+    <button class="dock-btn" data-tab="calendar"><span class="ico">📅</span><span>孕检</span></button>
+    <button class="dock-btn" data-tab="weight"><span class="ico">⚖️</span><span>体重</span></button>
+    <button class="dock-btn" data-tab="sync"><span class="ico">☁️</span><span>云同步</span></button>
+  </nav>
+
+  <script>
+    // =========================================================================
+    // 1. CONSTANTS & CORE DATA
+    // =========================================================================
+    const LMP_DATE = new Date(2026, 10, 9); // 2026-11-09
+    const EDD_DATE = new Date(2027, 7, 16); // 2027-08-16
+    const LOCAL_STATE_KEY = 'baby_app_state_v2';
+    const LOCAL_GH_KEY = 'baby_app_gh_cfg_v2';
+
+    const BABY_SIZES = {
+      4: '罂粟籽大小（胚胎正在子宫温暖着床）',
+      5: '芝麻粒大小（约2mm，神经管与原始心管开始发育！）',
+      6: '小扁豆大小（约4-6mm，小心脏开始规律跳动啦）',
+      7: '蓝莓大小（约1cm，小手小脚呈可爱的小芽状）',
+      8: '覆盆子大小（约1.6cm，五官轮廓初现）',
+      9: '小葡萄大小（约2.3cm，小尾巴消失，正式升级为胎儿）',
+      10: '金桔大小（约3.1cm，主要器官雏形基本完成）',
+      11: '无花果大小（约4.1cm，会在羊水里伸懒腰踢腿了）',
+      12: '青柠大小（约5.4cm，NT检查黄金周，手指脚趾分开）',
+      13: '豌豆荚大小（约7.4cm，指纹开始形成，即将迈入孕中期）',
+      14: '柠檬大小（约8.7cm，会做鬼脸和吸吮拇指动作）',
+      16: '牛油果大小（约11.6cm，听力结构发育，能感受外界声音）',
+      18: '甜椒大小（约14.2cm，初产妇18-20周开始能感觉到轻微胎动）',
+      20: '香蕉大小（约16.5cm，孕程过半！味蕾开始发育）',
+      22: '木瓜大小（约27cm全长，大排畸黄金周，眉眼清晰可见）',
+      24: '玉米棒大小（约30cm，重约600g，肺部支气管快速发育）',
+      26: '西葫芦大小（约35cm，眼睛开始能睁开感光）',
+      28: '大茄子大小（约37cm，重约1kg，进入孕晚期，每天定时数胎动）',
+      30: '卷心菜大小（约40cm，重约1.3kg，大脑沟回迅速加深）',
+      32: '哈密瓜大小（约42cm，重约1.7kg，皮下脂肪渐丰满）',
+      35: '蜜瓜大小（约46cm，重约2.4kg，肺部接近成熟）',
+      37: '奶油生菜/小冬瓜大小（约48cm，重约2.9kg，恭喜正式足月！）',
+      40: '小西瓜大小（约50cm，重约3.3kg，随时准备和爸妈见面啦！）'
+    };
+
+    // 56 Comprehensive Chinese Food Taboo / Limit / Safe Encyclopedia Items
+    const FOODS = [
+      // --- 绝对禁碰 (ban) ---
+      { name: '白酒 / 红酒 / 啤酒 / 果酒', cat: 'ban', tag: '一口别碰', kw: '酒精 葡萄酒 鸡尾酒', reason: '酒精无任何安全下限！可直接穿透胎盘屏障，导致胎儿酒精谱系障碍、智力及神经发育受损。' },
+      { name: '酒酿 / 醪糟（酒酿圆子·醪糟蛋）', cat: 'ban', tag: '中式隐形酒', kw: '米酒 甜酒酿 催奶汤', reason: '传统误以为“补气下奶”，实则酒酿含 1.5%～5% 真实酒精，加热几分钟根本无法完全挥发，孕期全程禁吃！' },
+      { name: '日料刺身 / 生鱼片 / 生海胆', cat: 'ban', tag: '寄生虫与细菌', kw: '三文鱼刺身 北极贝 甜虾 日式料理', reason: '生海鲜携带异尖线虫、副溶血性弧菌及李斯特菌；老婆虽不过敏海鲜，但三文鱼必须彻底煎熟/烤熟吃！' },
+      { name: '潮汕生腌 / 醉虾 / 醉蟹 / 醉螺', cat: 'ban', tag: '双重高危', kw: '血蛤 腌蟹 生虾', reason: '同时叠加“高度酒精 + 活体寄生虫（肺吸虫/肝吸虫）+ 致病菌”，孕期严禁触碰！' },
+      { name: '溏心蛋 / 温泉蛋 / 生鸡蛋液', cat: 'ban', tag: '沙门氏菌', kw: '无菌蛋 寿喜烧蘸生蛋 提拉米苏 自制沙拉酱', reason: '半熟蛋可能携带沙门氏菌引发高热剧烈腹泻诱发宫缩；寿喜烧切勿蘸生蛋液，鸡蛋必须蛋白蛋黄全凝固！' },
+      { name: '未全熟牛排（3分/5分/7分熟）', cat: 'ban', tag: '弓形虫风险', kw: '西餐 牛肉塔塔 生肉', reason: '未熟透的猪牛羊肉可能存活弓形虫包囊，导致胎儿宫内感染畸形；西餐点牛排请明确要求全熟（Well-done）。' },
+      { name: '火锅未涮透的肥牛 / 毛肚 / 脑花', cat: 'ban', tag: '弓形虫高发', kw: '七上八下 鸭肠 黄喉 涮羊肉', reason: '“七上八下”涮十几秒无法杀灭弓形虫！火锅肉类必须彻底变色煮透，且夹生肉与入口的筷子严格分开。' },
+      { name: '冰箱冷藏直接冷吃的卤味 / 熟食 / 凉菜', cat: 'ban', tag: '李斯特菌重灾区', kw: '鸭脖 夫妻肺片 冷切火腿 隔夜剩菜 寿司', reason: '李斯特菌在4℃冰箱照样繁殖，孕妇感染率高常人10~20倍且可致死胎流产！剩菜卤味吃前必须回锅加热至滚烫 ≥75℃！' },
+      { name: '未经巴氏杀菌的现挤生奶 / 软奶酪', cat: 'ban', tag: '李斯特菌高危', kw: '农家散装鲜羊奶 布里奶酪 蓝纹奶酪 菲达', reason: '生鲜散装奶及进口霉菌软奶酪（Brie/Camembert/Blue/Feta）极易污染李斯特菌；认准超市正规巴氏奶或常温纯奶。' },
+      { name: '超市/外卖切好久放的水果拼盘（果切）', cat: 'ban', tag: '交叉污染', kw: '街边切块西瓜 哈密瓜果盒', reason: '案板刀具交叉污染+冷柜久放极易滋生李斯特菌与大肠杆菌；买整果回家洗净现切现吃。' },
+      { name: '鲨鱼(鱼翅) / 旗鱼 / 剑鱼 / 方头鱼', cat: 'ban', tag: '高甲基汞伤脑', kw: '马林鱼 王鲭 大马鲛鱼 大目金枪鱼 蓝鳍金枪鱼', reason: '食物链顶端大型掠食海鱼体内蓄积高浓度甲基汞，直接损伤胎儿大脑皮层与视神经发育。' },
+      { name: '发芽或变绿土豆 / 未炒熟四季豆', cat: 'ban', tag: '天然植物毒素', kw: '马铃薯 龙葵素 芸豆 野生菌菇 霉变坚果', reason: '龙葵素与皂苷可致严重中毒及潜在致畸；土豆发芽整颗丢弃，四季豆必须焖煮熟透。' },
+      { name: '青木瓜（生木瓜沙拉）', cat: 'ban', tag: '干扰孕激素', kw: '东南亚青木瓜丝 泰式沙拉', reason: '未成熟的青木瓜乳汁含高浓度木瓜蛋白酶与木瓜碱，动物实验显示可刺激子宫收缩，孕期避免食用。' },
+      { name: '功能能量饮料（红牛 / 魔爪等）', cat: 'ban', tag: '高咖啡因+牛磺酸', kw: '提神饮料 运动功能饮', reason: '高浓缩咖啡因叠加多种兴奋性添加成分，明确标注孕妇不宜饮用。' },
+      { name: '烟草 / 二手烟 / 三手烟 / 槟榔', cat: 'ban', tag: '明确致畸早产', kw: '电子烟 抽烟 烟味残留', reason: '尼古丁与一氧化碳使胎盘血管收缩导致胎儿缺氧、低出生体重及早产，亲友在家及车内严禁吸烟。' },
+
+      // --- 滋补药材/茶饮黑名单 (herb) ---
+      { name: '藏红花 / 红花 / 益母草', cat: 'herb', tag: '强活血促宫缩', kw: '活血中药 调经茶 泡脚包', reason: '强烈兴奋子宫平滑肌、活血化瘀，极易引发先兆流产（含藏红花/红花的泡脚药包也建议停用）。' },
+      { name: '当归 / 川芎 / 三七(田七) / 桃仁', cat: 'herb', tag: '活血药膳禁入汤', kw: '当归炖鸡 四物汤 跌打药酒', reason: '广东/南方家庭常见煲汤药材，有明显活血行气作用，煲鸡汤排骨汤切勿随手丢当归三七！' },
+      { name: '大量生薏米（浓薏米水）', cat: 'herb', tag: '兴奋子宫平滑肌', kw: '红豆薏米水 薏苡仁 祛湿茶', reason: '药理提示薏苡仁油对子宫平滑肌有兴奋作用；孕期消水肿请用“赤小豆/红豆 + 冬瓜汤”，别煮浓薏米水。' },
+      { name: '人参 / 西洋参 / 鹿茸 / 大补药酒', cat: 'herb', tag: '大补反伤胎', kw: '高丽参 党参黄芪浓汤', reason: '健康28岁孕妇绝不需要大补参茸！易引起血压升高、失眠烦躁甚至加重妊娠高血压风险。' },
+      { name: '桂圆 / 龙眼干（桂圆红枣汤）', cat: 'herb', tag: '高糖极易上火', kw: '干桂圆 补血汤', reason: '干桂圆含糖量极高且性温燥，大量喝桂圆汤极易引发便秘、口腔溃疡与血糖飙升（偶尔吃1~2颗鲜龙眼无妨）。' },
+      { name: '浓缩山楂丸 / 山楂茶 / 大量山楂糕', cat: 'herb', tag: '刺激子宫与胃酸', kw: '冰糖葫芦 开胃山楂片', reason: '大量山楂提取物对子宫平滑肌有一定刺激且加重孕期反酸烧心；嘴馋吃一两颗山楂无碍，切勿当零食狂炫。' },
+      { name: '芦荟（鲜芦荟果肉 / 芦荟汁 / 芦荟酸奶）', cat: 'herb', tag: '骨盆充血致泻', kw: '芦荟茶 排毒通便', reason: '含芦荟大黄素，刺激肠道剧烈蠕动并引起骨盆腔充血，严重可诱发流产（外涂纯芦荟保湿胶安全）。' },
+      { name: '马齿苋（野生凉拌菜）', cat: 'herb', tag: '寒凉滑利', kw: '野菜 苋菜区分', reason: '马齿苋汁液对子宫有明显兴奋作用，孕期禁食（普通菜市场红绿苋菜做熟吃是安全的，勿混淆）。' },
+      { name: '阿胶 / 不明配方保胎偏方 / 假血燕', cat: 'herb', tag: '无循证且重金属风险', kw: '阿胶糕 固元膏 中药安胎茶', reason: '阿胶本质是驴皮胶原蛋白（非优质蛋白且常含黄酒高糖），对孕期补铁远不如瘦牛肉和天维美里的铁安全有效；切勿乱服民间保胎草药。' },
+      { name: '含麝香/红花的外用风湿膏药·跌打油', cat: 'herb', tag: '经皮吸收隐患', kw: '伤湿止痛膏 正红花油 清凉油大量涂腹', reason: '腰酸背痛切忌乱贴含麝香、红花、乳香没药的活血膏药！改用局部温热毛巾敷或托腹带缓解。' },
+
+      // --- 严格限量（含天维美叠加特别提醒）(limit) ---
+      { name: '猪肝 / 鸡肝 / 鹅肝（⚠️天维美特别提醒）', cat: 'limit', tag: '防视黄醇维A致畸', kw: '动物内脏 鹅肝酱 卤肝', reason: '100g猪肝含高达5000+μg视黄醇维A（直接破3000μg致畸红线）！天维美已包揽27mg铁和β-胡萝卜素，孕早期建议不吃肝脏，孕中晚期最多每周1次≤25~50g（两三薄片）。' },
+      { name: '大量海带（⚠️天维美特别提醒）', cat: 'limit', tag: '防总碘超500μg上限', kw: '海带结 海带丝 昆布汤 海藻', reason: '天维美每粒已含150μg碘 + 家用加碘盐约110μg = 260μg（已达标230μg）！干海带碘含量极高，偶尔喝碗紫菜汤/吃海鱼没问题，但别每周多次大量吃海带以防碘过量伤及胎儿甲状腺。' },
+      { name: '其他叶酸片 / 铁剂 / 维D3 / 鱼肝油（⚠️必看）', cat: 'limit', tag: '严禁重复叠吃', kw: '斯利安 爱乐维 藻油DHA AD滴剂', reason: '天维美1粒已含800μg叶酸(近1000μg上限)+27mg铁+1000IU维D3+200mg DHA！严禁再叠吃单方叶酸、铁片或含维A的鱼肝油！' },
+      { name: '现磨咖啡（美式 / 拿铁）', cat: 'limit', tag: '每日咖啡因≤200mg', kw: '星巴克 瑞幸 浓缩咖啡', reason: '每日总咖啡因控制在 200mg 以内（最好≤150mg）是安全的：相当于每天最多 1 小杯单份浓缩拿铁（约75~100mg），点单选低因（Decaf）更佳。' },
+      { name: '浓茶底奶茶（霸王茶姬 / 港式丝袜奶茶等）', cat: 'limit', tag: '隐形高咖啡因+高糖', kw: '喜茶 柠檬茶 乌龙茶 绿茶 抹茶', reason: '极易踩坑！一杯原叶鲜奶茶咖啡因常高达 120～200mg（比拿铁还猛）且影响铁钙吸收；喝了奶茶当天就别喝咖啡，尽量选无茶底鲜奶/少糖。' },
+      { name: '小龙虾 / 烧烤夜宵', cat: 'limit', tag: '必须活虾全熟去头', kw: '麻辣小龙虾 炭烤羊肉串', reason: '可以偶尔解馋，但绝不吃虾头（重金属富集在虾头腮部），必须彻底高温煮透防肺吸虫；少选街边重油辣及炭火烟熏焦糊烤串。' },
+      { name: '鲜榨果汁 / 碳酸可乐 / 甜品蛋糕', cat: 'limit', tag: '控游离糖防糖耐不过', kw: '橙汁 奶茶 含糖饮料 反式脂肪', reason: '1杯鲜榨橙汁=4个橙子的糖分瞬间入血！极易导致24~28周糖耐量（OGTT）不过关；直接啃整果，少吃植脂末人造奶油蛋糕。' },
+      { name: '西瓜 / 荔枝 / 榴莲 / 葡萄（高GI水果）', cat: 'limit', tag: '每天水果总量≤350g', kw: '热带甜水果 夏天吃冰西瓜', reason: '2027年夏天正是老婆孕晚期！西瓜榴莲升糖极快，每次吃 1~2 小块（约150~200g）放在两餐之间当加餐，切忌抱半个西瓜用勺挖。' },
+      { name: '腌制咸菜 / 腊肉香肠 / 泡面重盐外卖', cat: 'limit', tag: '每日食盐＜5g', kw: '酸菜 咸鱼 培根 亚硝酸盐', reason: '高亚硝酸盐+高钠不仅加重肾脏负担，还会让孕中晚期下肢水肿与妊娠高血压风险飙升。' },
+      { name: '金枪鱼罐头（长鳍 vs 轻肉）', cat: 'limit', tag: '看准鱼种控频次', kw: '吞拿鱼三明治 赛百味', reason: '白色长鳍金枪鱼（Albacore）汞偏高，每周≤100g；水浸轻肉金枪鱼（Skipjack/Light）相对低汞，每周1~2小罐内安全。' },
+      { name: '料酒 / 烹饪黄酒', cat: 'limit', tag: '必须敞口久炖挥发', kw: '去腥料酒 红烧肉', reason: '炒菜去腥放半勺料酒高温翻炒挥发后残留极微无需焦虑（也可直接用姜葱柠檬汁替代去腥）；但严禁出锅前淋酒或焖盖短煮。' },
+
+      // --- 辟谣其实能吃（附安全吃法）(safe) ---
+      { name: '大闸蟹 / 梭子蟹（全熟）', cat: 'safe', tag: '科学辟谣·放心适量吃', kw: '螃蟹 海鲜 流产谣言', reason: '“吃螃蟹流产/横着走”纯属无稽之谈！老婆无海鲜过敏，蟹肉高蛋白富锌低脂；只要买鲜活蟹彻底蒸熟15~20分钟、一次吃1只别贪多受凉腹泻，完全安全！' },
+      { name: '三文鱼(全熟) / 鳕鱼 / 鲈鱼 / 黄花鱼 / 带鱼', cat: 'safe', tag: '黄金低汞富DHA鱼', kw: '海鱼 银鳕鱼 鲳鱼 沙丁鱼', reason: '极力推荐每周吃 2～3 次！低汞且富含优质蛋白、DHA 与硒（正好补足天维美0硒缺口），清蒸或香煎全熟即可。' },
+      { name: '基围虾 / 大明虾 / 全熟扇贝蛤蜊生蚝', cat: 'safe', tag: '补锌补硒优等生', kw: '海虾 河虾 贝类', reason: '虾与贝类处于食物链底端，几乎无汞富集且极富锌、硒、优质蛋白；唯一要求是必须100%煮熟开口，不吃半生烤生蚝。' },
+      { name: '纯牛奶 / 无糖酸奶 / 巴氏干酪片', cat: 'safe', tag: '补足天维美650mg钙缺口', kw: '鲜牛奶 舒化奶 奶酪', reason: '老婆无乳糖不耐受，每天 400～500mL 巴氏纯奶或常温纯奶+无糖酸奶，是补齐天维美钙缺口最高效、最安全的天然钙源！' },
+      { name: '全熟水煮蛋 / 蒸蛋羹 / 荷包蛋', cat: 'safe', tag: '补足天维美0胆碱缺口', kw: '鸡蛋 蛋黄 鸭蛋 鹅蛋', reason: '天维美不含胆碱，每天1～2个全熟鸡蛋（连蛋黄一起吃）提供近300mg脑黄金胆碱！（注：“鹅蛋去胎毒”是谣言，普通鸡蛋营养性价比最高）。' },
+      { name: '瘦牛肉 / 羊肉 / 鸭肉 / 兔肉', cat: 'safe', tag: '破除“兔唇/羊癫疯”迷信', kw: '红肉 涮全熟羊肉 酱牛肉', reason: '“吃兔肉兔唇、吃羊肉羊癫疯、吃鸭肉摇摆”全是谐音迷信！全熟瘦牛羊肉富含优质蛋白与血红素铁，孕中晚期每周必吃3~4次。' },
+      { name: '鸭血 / 猪血（鸭血粉丝/毛血旺清淡版）', cat: 'safe', tag: '天然补铁王且无维A超标', kw: '动物血 血豆腐', reason: '相比猪肝，鸭血/猪血不仅铁含量极高好吸收，而且完全没有维生素A过量致畸风险！正规超市盒装鸭血彻底煮熟每周吃1次超棒。' },
+      { name: '酱油 / 黑芝麻 / 紫菜（“皮肤变黑”辟谣）', cat: 'safe', tag: '肤色由基因决定', kw: '老抽 生抽 肤色谣言', reason: '宝宝皮肤黑白100%由爸妈遗传基因决定，吃酱油绝对不会变黑（只需注意控制酱油中的钠盐别超标即可）。' },
+      { name: '冰淇淋 / 冰镇水（正规品牌少量）', cat: 'safe', tag: '子宫恒温37℃冻不着娃', kw: '雪糕 冷饮 夏天解暑', reason: '只要肠胃平时吃冷不拉肚子，买独立包装大品牌冰淇淋（避开街边软冰淇淋机防李斯特菌），盛夏热了慢慢小口吃半根解馋完全OK。' },
+      { name: '熟透的黄木瓜 / 猕猴桃 / 草莓 / 蓝莓', cat: 'safe', tag: '低GI高维C明星水果', kw: '苹果 柚子 樱桃 西梅', reason: '完全熟透的橙黄色木瓜不含青木瓜风险；猕猴桃草莓富含维C助铁吸收，西梅火龙果更是孕晚期缓解便秘神器！' },
+      { name: '葱姜蒜 / 醋 / 少量辣椒花椒（家常调味）', cat: 'safe', tag: '开胃止吐无害', kw: '生姜水 陈醋 香菜 咖喱', reason: '家常菜正常放葱姜蒜醋完全安全（生姜柠檬水还能缓解早孕恶心！）；辣椒本身不伤胎，只是孕晚期重辣易引发便秘痔疮需适度。' },
+      { name: '豆腐 / 豆浆 / 腐竹（大豆制品）', cat: 'safe', tag: '植物雌激素双向安全', kw: '黄豆 黑豆 豆腐脑', reason: '大豆异黄酮不会影响胎儿性别或激素！豆浆必须彻底煮沸5分钟以上（假沸有皂苷致吐），石膏/卤水豆腐更是补钙补镁高手。' },
+      { name: '原味核桃 / 巴旦木 / 南瓜子 / 开心果', cat: 'safe', tag: '补镁与健康脂肪', kw: '每日坚果 腰果 榛子', reason: '每天一小把（去壳约10g：如2颗核桃+5颗巴旦木），正好补足天维美缺少的镁和α-亚麻酸；认准原味无盐款，受潮发苦立刻吐掉。' },
+      { name: '燕麦 / 藜麦 / 糙米 / 红薯 / 玉米', cat: 'safe', tag: '控糖抗便秘主力主食', kw: '全谷物 杂粮饭 荞麦面 山药', reason: '将白米饭的1/3～1/2换成全谷杂豆薯类，既补充天维美缺少的镁和膳食纤维，又能稳住餐后血糖轻松过糖耐！' },
+      { name: '菠菜 / 西兰花 / 油菜 / 芥蓝 / 彩椒', cat: 'safe', tag: '深色蔬菜每天占一半+', kw: '绿叶菜 番茄 芦笋 冬瓜', reason: '富含天然叶酸、钙、镁、钾、维C和膳食纤维（菠菜焯水30秒去掉草酸后钙镁吸收更好）。' },
+      { name: '柠檬水 / 淡蜂蜜水(控量) / 菊花枸杞淡泡', cat: 'safe', tag: '帮助喝够1800mL水', kw: '白开水 苏打水 无糖气泡水', reason: '白开水没味道喝不下时，切两片鲜柠檬或喝无糖无咖啡因纯气泡水非常能缓解孕吐恶心。' },
+      { name: '腐乳 / 臭豆腐 / 泡菜（正规少量解馋）', cat: 'limit', tag: '高钠仅限点缀', kw: '老干妈 榨菜 下饭菜', reason: '早孕没胃口配白粥夹一小筷子正规品牌榨菜/腐乳开胃没问题，但钠盐极高，孕中晚期尽量少碰。' },
+      { name: '桂皮 / 八角 / 香叶（五香卤料）', cat: 'safe', tag: '正常炖肉剂量安全', kw: '十三香 胡椒粉 孜然', reason: '炖一锅牛肉放一两颗八角小块桂皮提香剂量微乎其微，完全无需焦虑，别大量当药汤喝即可。' },
+      { name: '微波炉热饭 / Wi-Fi / 手机 / 地铁安检门', cat: 'safe', tag: '非电离辐射·无需防辐射服', kw: '电脑办公 吹风机 电磁炉', reason: '日常家电和安检门均为安全的非电离辐射（防辐射服本质是心理安慰）；真正要避开的是医院 X光/CT 室（体检主动告知怀孕）。' },
+      { name: '叶黄素 / 益生菌 / 乳果糖（便秘时）', cat: 'safe', tag: '孕期安全常用辅助', kw: '西梅汁 便秘调理', reason: '孕期便秘切忌用力屏气或用开塞露/番泻叶猛泻！吃火龙果西梅喝足水无效时，乳果糖口服液是产科一线安全通便选择（遵医嘱）。' }
+    ];
+
+    // 29 Nutrients (China DRIs 2023 + Nature Made Prenatal + DHA deduction)
+    const NUTRIENTS = [
+      { name: '总能量 (EER)', cat: 'macro', t1: '1700 kcal (+0)', t2: '1950 kcal (+250)', t3: '2100 kcal (+400)', nm: '5 kcal', ul: '按体重增速控', plan: '孕早不用多吃；孕中+250kcal≈多1杯奶+1蛋+半两肉；孕晚+400kcal' },
+      { name: '蛋白质 (RNI)', cat: 'macro', t1: '55 g (+0)', t2: '70 g (+15)', t3: '85 g (+30)', nm: '0 g', ul: '占能量12-20%', plan: '靠日常饮食：每天400-500mL奶(15g)+1-2蛋(10g)+3-4两鱼虾瘦肉(35g)+豆腐主食轻松达标' },
+      { name: '碳水化合物', cat: 'macro', t1: '≥ 130 g (底线)', t2: '占能量50-65%', t3: '占能量50-65%', nm: '0 g', ul: '游离糖 < 25 g', plan: '孕吐期保底3.5两生米面防饥饿酮症伤胎脑；中晚期粗细搭配稳血糖' },
+      { name: '总脂肪', cat: 'macro', t1: '占能量20-30%', t2: '占能量20-30%', t3: '占能量20-30%', nm: '0.5 g', ul: '饱和<10% 反式=0', plan: '每天烹调植物油25g + 原味坚果10g + 低汞海鱼' },
+      { name: 'DHA + EPA', cat: 'macro', t1: 'DHA ≥ 200 mg', t2: 'DHA ≥ 200 mg', t3: 'DHA ≥ 200 mg', nm: '✅ 200 mg DHA', ul: '补剂 ≤1000 mg', plan: '天维美已100%达标！无需另买藻油，每周再吃1-2次熟三文鱼/鳕鱼/鲈鱼更佳' },
+      { name: '膳食纤维 (AI)', cat: 'macro', t1: '25～30 g', t2: '29～34 g (+4)', t3: '29～34 g (+4)', nm: '0 g', ul: '—', plan: '2023版新增中晚+4g：靠每天1斤蔬菜+杂粮燕麦+水果防孕期便秘' },
+      { name: '饮水量 (AI)', cat: 'macro', t1: '1500～1700 mL', t2: '1800～2000 mL', t3: '1800～2000 mL+', nm: '—', ul: '少量多次', plan: '2023版新增中晚+300mL；2027年6-8月盛夏孕晚期出汗多需及时补温水' },
+
+      { name: '钙 Ca (RNI)', cat: 'mineral', t1: '800 mg', t2: '800 mg*', t3: '800 mg*', nm: '⚠️ 仅 150 mg', ul: '2000 mg', plan: '【头号食补缺口：差650mg】早晚共喝400-500mL纯奶/酸奶(≈500mg)+豆腐绿叶菜(≈180mg)补齐；与天维美错开2h' },
+      { name: '铁 Fe (RNI)', cat: 'mineral', t1: '18 mg (+0)', t2: '25 mg (+7)', t3: '29 mg (+11)', nm: '✅ 27 mg', ul: '42 mg', plan: '天维美已几乎包圆！严禁私自加铁剂；每周正常吃3-4次瘦牛猪肉+1次鸭血即可，随正餐吃防反胃' },
+      { name: '碘 I (RNI)', cat: 'mineral', t1: '230 μg', t2: '230 μg', t3: '230 μg', nm: '✅ 150 μg', ul: '⚠️ 500 μg', plan: '天维美150μg + 家用加碘盐(≈110μg) = 260μg完美达标！正常吃海鱼紫菜，切忌频繁狂吃海带防破500μg' },
+      { name: '锌 Zn (RNI)', cat: 'mineral', t1: '8.5～9.5 mg', t2: '10.0～10.5 mg', t3: '10.0～10.5 mg', nm: '✅ 11 mg', ul: '40 mg', plan: '天维美已满额覆盖，配合日常红肉、熟透贝类鱼虾无忧' },
+      { name: '镁 Mg (AI)', cat: 'mineral', t1: '310～330 mg', t2: '370 mg', t3: '370 mg', nm: '⚠️ 仅 45 mg', ul: '补剂 ≤350 mg', plan: '【缺口约280-325mg】靠每天1小把原味坚果+深绿叶菜+杂粮饭+豆腐补足，预防小腿抽筋' },
+      { name: '硒 Se (RNI)', cat: 'mineral', t1: '65 μg', t2: '65 μg', t3: '65 μg', nm: '⚠️ 0 μg', ul: '400 μg', plan: '【0覆盖靠食补】老婆不忌海鲜，每天鸡蛋+瘦肉+每周2-3次海鱼大虾即可100%满足' },
+      { name: '钾 K (AI)', cat: 'mineral', t1: '2000 mg', t2: '2000 mg', t3: '2000 mg', nm: '0 mg', ul: '—', plan: '每天吃够1斤蔬菜+水果+土豆/红薯，帮助孕晚期排钠消水肿、稳血压' },
+      { name: '钠 Na (AI)', cat: 'mineral', t1: '1500 mg', t2: '1500 mg', t3: '1500 mg', nm: '0 mg', ul: '食盐 < 5 g/天', plan: '严控炒菜盐、酱油蚝油与重口外卖，孕晚期控盐防浮肿' },
+      { name: '磷 P (RNI)', cat: 'mineral', t1: '720 mg', t2: '720 mg', t3: '720 mg', nm: '适量(磷酸钙)', ul: '3000 mg', plan: '日常肉蛋奶极充裕，少喝碳酸可乐防高磷夺钙' },
+      { name: '铜 Cu (AI)', cat: 'mineral', t1: '0.9 mg', t2: '0.9 mg', t3: '0.9 mg', nm: '0 mg', ul: '8 mg', plan: '坚果、杂粮、豆类、海鲜虾贝轻松满足，无需单补' },
+
+      { name: '叶酸 B9 (RNI)', cat: 'vitamin', t1: '600 μg DFE', t2: '600 μg DFE', t3: '600 μg DFE', nm: '✅ 800μg (1330 DFE)', ul: '⚠️ 合成 1000 μg', plan: '已足量且接近1000μg合成上限！绝对不要再叠加吃任何单方叶酸片！正常吃绿叶菜不计入合成上限' },
+      { name: '胆碱 (AI)', cat: 'vitamin', t1: '450～500 mg', t2: '450～500 mg', t3: '450～500 mg', nm: '🚨 0 mg', ul: '3500 mg', plan: '【第二大缺口·脑记忆核心】每天必吃1-2个全熟鸡蛋(连蛋黄≈140-280mg)+瘦肉鱼虾豆腐即可补齐！' },
+      { name: '维生素 D3 (AI)', cat: 'vitamin', t1: '10 μg (400 IU)', t2: '10 μg (400 IU)', t3: '10 μg (400 IU)', nm: '✅ 25 μg (1000 IU)', ul: '50 μg (2000 IU)', plan: '天维美1000 IU完全覆盖冬季缺口！不用另买D3，建档查25-(OH)D后再看医嘱' },
+      { name: '维生素 A (RNI)', cat: 'vitamin', t1: '660 μg RAE', t2: '730 μg RAE', t3: '730 μg RAE', nm: '✅ 770μg (β胡萝卜素)', ul: '⚠️ 视黄醇 3000 μg', plan: '天维美采用100%安全植物β-胡萝卜素；只需注意孕早不吃猪肝/鹅肝，孕中晚严控肝脏频次防视黄醇超标' },
+      { name: '维生素 C (RNI)', cat: 'vitamin', t1: '100 mg', t2: '115 mg (+15)', t3: '115 mg (+15)', nm: '✅ 85 mg', ul: '2000 mg', plan: '仅差15-30mg：每天吃半个猕猴桃/几颗草莓/一盘彩椒西兰花即超额完成并助铁吸收' },
+      { name: '维生素 E (AI)', cat: 'vitamin', t1: '14 mg α-TE', t2: '14 mg α-TE', t3: '14 mg α-TE', nm: '✅ 15 mg', ul: '700 mg', plan: '天维美+日常植物油坚果已完全满足，勿额外买维E胶丸' },
+      { name: '维生素 K (AI)', cat: 'vitamin', t1: '80 μg', t2: '80 μg', t3: '80 μg', nm: '✅ 90 μg', ul: '—', plan: '天维美+绿叶蔬菜完全满足' },
+      { name: '维生素 B1 (RNI)', cat: 'vitamin', t1: '1.2 mg', t2: '1.4 mg (+0.2)', t3: '1.5 mg (+0.3)', nm: '✅ 1.4 mg', ul: '—', plan: '天维美+杂粮瘦猪肉轻松达标' },
+      { name: '维生素 B2 (RNI)', cat: 'vitamin', t1: '1.2 mg', t2: '1.3 mg (+0.1)', t3: '1.4 mg (+0.2)', nm: '✅ 1.4 mg', ul: '—', plan: '天维美+每日牛奶鸡蛋轻松达标（服后尿液偏亮黄属B2正常代谢，多喝水即可）' },
+      { name: '烟酸 B3 (RNI)', cat: 'vitamin', t1: '12 mg NE', t2: '15 mg NE (+3)', t3: '16 mg NE (+4)', nm: '✅ 18 mg', ul: '烟酰胺 900 mg', plan: '天维美已满额覆盖' },
+      { name: '维生素 B6 (RNI)', cat: 'vitamin', t1: '1.4 mg', t2: '2.2 mg (+0.8)', t3: '2.2 mg (+0.8)', nm: '✅ 1.9 mg', ul: '60 mg', plan: '天维美已提供1.9mg；若孕吐严重需加服止吐维B6请咨询产科医生' },
+      { name: '维生素 B12 (RNI)', cat: 'vitamin', t1: '2.9 μg', t2: '2.9 μg', t3: '2.9 μg', nm: '✅ 5.2 μg', ul: '—', plan: '2023版上调至2.9μg，天维美5.2μg+肉蛋奶充沛达标，生物素30μg与泛酸6mg亦已含' }
+    ];
+
+    const PORTIONS = {
+      t1: [
+        { title: '🍚 谷薯主食', val: '谷类 200-250g + 薯 50g', tip: '孕吐重时少食多餐、苏打饼干/吐司垫胃，保底 ≥130g 碳水防酮症' },
+        { title: '🥛 鲜奶/无糖酸奶', val: '300～500 mL / 天', tip: '早晚分喝，补足天维美缺少的钙（与吃天维美错开2小时）' },
+        { title: '🥚 全熟鸡蛋', val: '每天 1～2 个（带蛋黄）', tip: '核心任务：补足天维美 0 含量的“脑黄金”胆碱' },
+        { title: '🐟 瘦肉与低汞鱼虾', val: '合计 100～120 g', tip: '全熟三文鱼/鳕鱼/鲈鱼/基围虾/瘦牛肉轮换，不吃猪肝' },
+        { title: '🥬 新鲜蔬菜', val: '300～500 g / 天', tip: '深绿叶菜与彩椒番茄占一半以上，焯水清炒少油烟' },
+        { title: '🍓 低糖新鲜水果', val: '200～300 g / 天', tip: '猕猴桃、草莓、蓝莓、苹果，整果吃勿榨汁' },
+        { title: '🥜 大豆与原味坚果', val: '豆15g + 坚果10g', tip: '1杯熟豆浆或1块豆腐 + 2颗核桃5颗巴旦木补镁' },
+        { title: '💧 烹调油·碘盐·水', val: '油25g · 盐<5g · 水1700mL', tip: '家用加碘盐正常炒菜（勿狂吃海带），柠檬温水防恶心' }
+      ],
+      t2: [
+        { title: '🍚 杂粮谷薯主食', val: '谷类 225-275g + 薯 50-75g', tip: '全谷杂豆（燕麦/糙米/玉米）占1/3~1/2，迎战26周糖耐大考' },
+        { title: '🥛 鲜奶/无糖酸奶', val: '400～500 mL / 天', tip: '早一杯纯奶+晚一杯无糖酸奶，纯食补钙800mg稳达标' },
+        { title: '🥚 全熟鸡蛋', val: '每天 1～2 个（带蛋黄）', tip: '持续供给胎脑海马体发育所需高胆碱' },
+        { title: '🥩 鱼虾瘦肉 + 鸭血', val: '合计 150～200 g / 天', tip: '每周2-3次低汞海鱼虾 + 3-4次瘦牛猪肉 + 1次鸭血豆腐' },
+        { title: '🥦 深色高纤蔬菜', val: '400～500 g / 天', tip: '按“先吃菜→再吃肉蛋→最后吃杂粮饭”顺序吃，餐后血糖超稳' },
+        { title: '🥝 两餐间水果', val: '200～350 g / 天', tip: '放上午10点/下午3点加餐，优选猕猴桃、柚子、草莓、樱桃' },
+        { title: '🥜 大豆与原味坚果', val: '豆20g + 坚果10g', tip: '卤水豆腐/腐竹 + 原味坚果补钙与370mg镁' },
+        { title: '💧 烹调油·碘盐·水', val: '油25g · 盐<5g · 水1800-2000mL', tip: '2023新标：饮水+300mL、膳食纤维+4g；餐后散步30分钟' }
+      ],
+      t3: [
+        { title: '🍚 控精碳高纤主食', val: '谷类 225-275g + 薯 75g', tip: '少食多餐防子宫顶胃烧心，严控甜点夜宵面条防巨大儿' },
+        { title: '🥛 鲜奶/无糖酸奶', val: '500 mL / 天', tip: '若夜间小腿抽筋，可在睡前额外加300mg柠檬酸钙' },
+        { title: '🥚 全熟鸡蛋', val: '每天 1～2 个', tip: '优质蛋白冲刺 85g/天 + 胆碱冲刺' },
+        { title: '🐟 高蛋白鱼虾红肉', val: '合计 175～225 g / 天', tip: '加蛋白不加肥油，每周3次深海鱼虾大补DHA与硒' },
+        { title: '🥬 高钾高纤蔬菜', val: '400～500 g / 天', tip: '冬瓜、菠菜、西兰花、菌菇，排钠利水消夏浮肿、抗便秘' },
+        { title: '🫐 夏季控糖水果', val: '200～350 g / 天', tip: '2027年盛夏严控冰西瓜/荔枝不过量，通便优选西梅火龙果' },
+        { title: '🥜 大豆与原味坚果', val: '豆20g + 坚果10g', tip: '每天一小把南瓜子/巴旦木，补镁助眠稳血压' },
+        { title: '💧 盛夏补水与控盐', val: '油25g · 盐<5g · 水2000mL+', tip: '6-8月酷暑出汗多需足量喝温水，严控酱油咸菜防腿脚水肿' }
+      ]
+    };
+
+    const CHECKUPS = [
+      { id: 'c0', stage: 't1', date: '2026-12-28', wd: '周一', ga: '孕7周+0天', title: '第0次：早孕确认 B 超', win: '2026-12-21 ～ 2027-01-10（孕6～8⁺⁶周）', tags: ['无需空腹', '经腹憋尿/经阴排尿', '避开元旦'], must: '早孕B超（确认宫内妊娠、排除宫外孕、见胎心胎芽、核对孕周）', opt: '血β-HCG、孕酮（有腹痛或褐色分泌物时查）、甲功初筛', tip: '看到胎心胎芽后立刻办社区《母子健康手册》，并在1月4日前把春节前的 NT 超声号抢好！' },
+      { id: 'c1', stage: 't1', date: '2027-02-01', wd: '周一', ga: '孕12周+0天', title: '第1次：正式建档全套抽血 + NT 超声', win: '2027-01-25 ～ 2027-02-14（孕11～13⁺⁶周）', tags: ['⚠️必须春节前完成', '空腹8-12小时', '带早餐证件'], must: 'NT超声（颈项透明层+精准定预产期）；建医院大卡；血尿常规、ABO/Rh血型、肝肾功、空腹血糖、乙肝/梅毒/HIV', opt: '早唐或12周起无创DNA（NIPT）、甲功、血清铁蛋白、25-(OH)D、心电图、地贫筛查（南方地区）', tip: '2027-02-05除夕放假！定在2月1日既确保头臀长≥45mm，又留出2月2~4日防宝宝趴着不配合复扫。' },
+      { id: 'c2', stage: 't2', date: '2027-03-08', wd: '周一', ga: '孕17周+0天', title: '第2次：中期唐筛 / 无创DNA随访', win: '2027-02-15 ～ 2027-03-28（孕14～19⁺⁶周）', tags: ['通常无需空腹', '现场约好大排畸!'], must: '常规产检（血压/体重/宫高/腹围/多普勒胎心）；中期唐筛（15-20周，若已做无创DNA则解读报告）', opt: '血常规/甲功复查（前次异常者）', tip: '三甲医院大排畸极抢手（需提前约1个月），本次产检结束前务必把4月中旬大排畸号锁定！' },
+      { id: 'c3', stage: 't2', date: '2027-04-15', wd: '周四', ga: '孕22周+3天', title: '第3次：胎儿系统超声（大排畸）', win: '2027-03-29 ～ 2027-04-26（最佳22～24周）', tags: ['无需空腹/憋尿', '带巧克力甜点', '避清明赶五一前'], must: '胎儿系统结构排畸彩超（颅脑、颜面唇腭、脊柱、四腔心、腹腔脏器、四肢）+ 常规产检', opt: '胎儿心脏彩超（有指征者）、宫颈管长度测量', tip: '穿上下分体宽松衣服；若宝宝捂脸趴睡，吃块巧克力走动15分钟促进翻身。' },
+      { id: 'c4', stage: 't2', date: '2027-05-11', wd: '周二', ga: '孕26周+1天', title: '第4次：75g OGTT 糖耐量试验', win: '2027-04-26 ～ 2027-05-24（孕24～28周）', tags: ['严格空腹8-14h', '共抽3次血', '避开五一假期'], must: '75g口服葡萄糖耐量（空腹、服糖后1h、2h静脉血糖）；血常规、尿常规；常规产检', opt: '血清铁蛋白（强烈建议复查）、肝功/胆汁酸、Rh阴性查抗D滴度', tip: '前3天正常吃饭别突击节食；5分钟喝完糖水后静坐禁食禁水，包里备面包牛奶抽完第3管立刻吃防低血糖。' },
+      { id: 'c5', stage: 't3', date: '2027-06-11', wd: '周五', ga: '孕30周+4天', title: '第5次：小排畸 / 生长发育超声', win: '2027-05-31 ～ 2027-06-21（孕29～32周）', tags: ['无需空腹', '避开6月9日端午'], must: '胎儿生长发育彩超（估重、胎位、羊水量、胎盘位置与成熟度）+ 常规产检', opt: '血尿常规复查', tip: '自5月24日（满28周）起每天坚持早中晚数胎动，本次关注胎位是否已转头位。' },
+      { id: 'c6', stage: 't3', date: '2027-07-01', wd: '周四', ga: '孕33周+3天', title: '第6次：孕晚期常规与生化复查', win: '2027-06-28 ～ 2027-07-11（孕33～34⁺⁶周）', tags: ['若查肝功需空腹', '关注血压水肿'], must: '常规产检（血压/体重/下肢水肿/宫高腹围/胎位）、血常规、尿常规', opt: '肝肾功能、总胆汁酸、凝血四项、心电图', tip: '前一次产检问清本次是否抽肝肾功生化，若抽则空腹前往。' },
+      { id: 'c7', stage: 't3', date: '2027-07-15', wd: '周四', ga: '孕35周+3天', title: '第7次：GBS 筛查 + 电子胎心监护 (NST)', win: '2027-07-12 ～ 2027-07-25（孕35～36⁺⁶周）', tags: ['务必吃饱饭!', '启动胎心监护', '整理待产包'], must: 'B族链球菌（GBS）拭子筛查、电子胎心监护（NST 20分钟）、常规产检', opt: '骨盆条件初评、胎位复查B超', tip: '做胎心监护千万别饿肚子！吃饱带小甜食让宝宝保持清醒胎动才好一次过；本周把待产包收拾妥当。' },
+      { id: 'c8', stage: 't3', date: '2027-07-26', wd: '周一', ga: '孕37周+0天', title: '第8次：37周足月分娩前大评估', win: '2027-07-26 ～ 2027-08-01（正式足月）', tags: ['正式足月!', '此后每周1次', '定分娩方案'], must: '足月B超（胎儿估重、羊水指数、脐血流S/D、胎位）、胎心监护（NST）、血尿常规、顺产/剖宫产评估', opt: '无痛分娩麻醉门诊评估', tip: '满37周宝宝随时出生均属足月健康儿！待产包和证件袋放玄关随时可拎走。' },
+      { id: 'c9', stage: 't3', date: '2027-08-02', wd: '周一', ga: '孕38周+0天', title: '第9次：38周每周常规产检 + NST', win: '2027-08-02 ～ 2027-08-08', tags: ['吃饱做NST', '每周1次'], must: '常规产检（血压/体重/胎位/宫高）、电子胎心监护（NST）、尿常规', opt: '宫颈成熟度初评', tip: '准爸爸确认去医院产科夜间急诊通道与路线。' },
+      { id: 'c10', stage: 't3', date: '2027-08-09', wd: '周一', ga: '孕39周+0天', title: '第10次：39周每周常规产检 + NST', win: '2027-08-09 ～ 2027-08-15', tags: ['吃饱做NST', '关注入盆与宫缩'], must: '常规产检、电子胎心监护（NST）、尿常规、评估胎头入盆情况', opt: '羊水B超复查', tip: '密切留意见红、破水、规律宫缩（每5-6分钟疼30秒以上）三大入院信号。' },
+      { id: 'c11', stage: 't3', date: '2027-08-16', wd: '周一', ga: '孕40周+0天 (预产期)', title: '第11次：40周预产期评估', win: '2027-08-16 ～ 2027-08-22', tags: ['🎉预产期当天', 'B超查羊水+NST'], must: '常规产检 + 电子胎心监护（NST）+ B超复查羊水量与胎盘功能，商讨后续观察或催产时机', opt: '内检宫颈 Bishop 评分', tip: '仅5%宝宝在预产期当天出生，40~41周之间自然发动很常见，放平心态多散步。' },
+      { id: 'c12', stage: 't3', date: '2027-08-23', wd: '周一', ga: '孕41周+0天', title: '第12次：41周延期评估 / 住院引产（若未发动）', win: '2027-08-23 ～ 2027-08-29', tags: ['带齐住院包', '引产评估'], must: '全面母婴评估，国内常规建议满41周安排住院引产以防羊水减少及胎盘老化', opt: '办理入院手续', tip: '带齐身份证、医保卡、母子健康手册、产检全套报告与待产包。' }
+    ];
+
+    const DAILY_HABITS = [
+      { id: 'h_nm', label: '💊 午餐或晚餐随餐温水服 1 粒天维美软胶囊（不空腹、不叠叶酸/铁/D3）' },
+      { id: 'h_milk', label: '🥛 早晚共喝够 400～500 mL 纯牛奶/无糖酸奶（补足 650mg 钙缺口，与天维美隔 2h）' },
+      { id: 'h_egg', label: '🥚 吃 1～2 个全熟鸡蛋（连蛋黄一起吃，补足天维美 0 胆碱缺口）' },
+      { id: 'h_safe', label: '🚫 严守饮食红线：肉蛋海鲜100%全熟、隔夜菜滚烫回锅、咖啡因≤200mg' },
+      { id: 'h_water', label: '💧 少量多次喝够 1700～2000 mL 温水 + 一小把原味坚果补镁' }
+    ];
+
+    // =========================================================================
+    // 2. STATE MANAGEMENT & GITHUB SERVERLESS BACKEND
+    // =========================================================================
+    const DEFAULT_STATE = {
+      version: 1,
+      updatedAt: new Date().toISOString(),
+      profile: {
+        age: 28,
+        lmp: '2026-11-09',
+        edd: '2027-08-16',
+        heightCm: 163,
+        preWeightKg: 58.4,
+        activityLevel: 1700
+      },
+      checkups: {},
+      checkupNotes: {},
+      dailyHabits: {},
+      weightLogs: [
+        { id: 'w-init', date: '2026-12-18', week: '5周+4天', weight: 58.4, note: '测出怀孕次日基准体重' }
+      ]
+    };
+
+    let state = loadLocalState();
+    let ghCfg = loadGhConfig();
+
+    function loadLocalState() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STATE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return Object.assign({}, DEFAULT_STATE, parsed, {
+            profile: Object.assign({}, DEFAULT_STATE.profile, parsed.profile || {})
+          });
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function loadGhConfig() {
+      let cfg = { owner: '', repo: '', branch: 'main', token: '' };
+      // Auto-detect owner & repo when hosted on https://<owner>.github.io/<repo>/
+      if (location.hostname.endsWith('.github.io')) {
+        cfg.owner = location.hostname.replace('.github.io', '');
+        const seg = location.pathname.split('/').filter(Boolean);
+        if (seg.length > 0) cfg.repo = seg[0];
+      }
+      try {
+        const saved = JSON.parse(localStorage.getItem(LOCAL_GH_KEY) || '{}');
+        cfg = Object.assign(cfg, saved);
+      } catch (e) {}
+      return cfg;
+    }
+
+    let pushTimer = null;
+    function saveState(toastMsg, triggerCloud = true) {
+      state.updatedAt = new Date().toISOString();
+      try { localStorage.setItem(LOCAL_STATE_KEY, JSON.stringify(state)); } catch (e) {}
+      if (toastMsg) showToast(toastMsg);
+      updateSyncPill('本地已保存');
+      if (triggerCloud && ghCfg.owner && ghCfg.repo && ghCfg.token) {
+        clearTimeout(pushTimer);
+        updateSyncPill('云端同步中...');
+        pushTimer = setTimeout(() => pushStateToGitHub(false), 900);
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2000);
+    }
+
+    function updateSyncPill(txt, ok) {
+      const pill = document.getElementById('sync-pill');
+      pill.textContent = txt;
+      pill.className = ok === true ? 'badge b-green' : (ok === false ? 'badge b-red' : 'badge b-subtle');
+    }
+
+    async function tryFetchInitialRemoteState() {
+      // 1) If token + owner/repo configured, pull directly from GitHub API (zero cache lag)
+      if (ghCfg.owner && ghCfg.repo && ghCfg.token) {
+        await pullStateFromGitHub(true);
+        return;
+      }
+      // 2) If hosted on http/https (e.g., GitHub Pages), read ./data/state.json so wife's phone sees latest committed data without needing token!
+      if (location.protocol.startsWith('http')) {
+        try {
+          const res = await fetch('./data/state.json?t=' + Date.now(), { cache: 'no-store' });
+          if (res.ok) {
+            const remote = await res.json();
+            const localRaw = localStorage.getItem(LOCAL_STATE_KEY);
+            if (!localRaw || new Date(remote.updatedAt || 0) > new Date(state.updatedAt || 0)) {
+              state = Object.assign({}, DEFAULT_STATE, remote, {
+                profile: Object.assign({}, DEFAULT_STATE.profile, remote.profile || {})
+              });
+              localStorage.setItem(LOCAL_STATE_KEY, JSON.stringify(state));
+              renderAll();
+              updateSyncPill('已加载云端最新', true);
+            }
+          }
+        } catch (e) {}
+      }
+    }
+
+    function b64EncodeUnicode(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach(b => bin += String.fromCharCode(b));
+      return btoa(bin);
+    }
+
+    function b64DecodeUnicode(b64) {
+      const bin = atob(b64.replace(/\s/g, ''));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    async function pullStateFromGitHub(silent = false) {
+      const msg = document.getElementById('gh-status-msg');
+      if (!ghCfg.owner || !ghCfg.repo) {
+        if (!silent) msg.textContent = '⚠️ 请先填写 GitHub 用户名与仓库名';
+        return;
+      }
+      try {
+        const headers = { 'Accept': 'application/vnd.github+json' };
+        if (ghCfg.token) headers['Authorization'] = `Bearer ${ghCfg.token}`;
+        const url = `https://api.github.com/repos/${encodeURIComponent(ghCfg.owner)}/${encodeURIComponent(ghCfg.repo)}/contents/data/state.json?ref=${encodeURIComponent(ghCfg.branch || 'main')}`;
+        const res = await fetch(url, { headers, cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const fileObj = await res.json();
+        const remote = JSON.parse(b64DecodeUnicode(fileObj.content));
+        if (!silent || new Date(remote.updatedAt || 0) >= new Date(state.updatedAt || 0)) {
+          state = Object.assign({}, DEFAULT_STATE, remote, {
+            profile: Object.assign({}, DEFAULT_STATE.profile, remote.profile || {})
+          });
+          localStorage.setItem(LOCAL_STATE_KEY, JSON.stringify(state));
+          renderAll();
+        }
+        updateSyncPill('GitHub 云同步正常', true);
+        if (!silent) {
+          msg.textContent = '✅ 已成功从 GitHub 拉取最新数据（更新时间：' + (remote.updatedAt || '') + '）';
+          showToast('已拉取云端最新数据');
+        }
+      } catch (err) {
+        if (!silent) msg.textContent = '❌ 拉取失败：' + err.message + '（请确认仓库包含 data/state.json 且权限正确）';
+      }
+    }
+
+    async function pushStateToGitHub(manual = true) {
+      const msg = document.getElementById('gh-status-msg');
+      if (!ghCfg.owner || !ghCfg.repo || !ghCfg.token) {
+        if (manual) msg.textContent = '⚠️ 请填写完整的 GitHub 用户名、仓库名和 Token';
+        return;
+      }
+      try {
+        const base = `https://api.github.com/repos/${encodeURIComponent(ghCfg.owner)}/${encodeURIComponent(ghCfg.repo)}/contents/data/state.json`;
+        const headers = {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': `Bearer ${ghCfg.token}`,
+          'Content-Type': 'application/json'
+        };
+        let sha = undefined;
+        const getRes = await fetch(`${base}?ref=${encodeURIComponent(ghCfg.branch || 'main')}`, { headers, cache: 'no-store' });
+        if (getRes.ok) {
+          const cur = await getRes.json();
+          sha = cur.sha;
+        }
+        const body = {
+          message: `chore(sync): update pregnancy tracker state (${new Date().toISOString().slice(0, 16)})`,
+          content: b64EncodeUnicode(JSON.stringify(state, null, 2)),
+          branch: ghCfg.branch || 'main'
+        };
+        if (sha) body.sha = sha;
+        const putRes = await fetch(base, { method: 'PUT', headers, body: JSON.stringify(body) });
+        if (!putRes.ok) {
+          const errTxt = await putRes.text();
+          throw new Error(`HTTP ${putRes.status}: ${errTxt.slice(0, 120)}`);
+        }
+        updateSyncPill('已同步至 GitHub', true);
+        if (manual) {
+          msg.textContent = '✅ 已成功推送到你的 GitHub 仓库 data/state.json！另一台手机刷新即可看到最新数据。';
+          showToast('已同步到 GitHub 云端');
+        }
+      } catch (err) {
+        updateSyncPill('云同步失败', false);
+        if (manual) msg.textContent = '❌ 推送失败：' + err.message;
+      }
+    }
+
+    // =========================================================================
+    // 3. UI RENDERING FUNCTIONS
+    // =========================================================================
+    function formatDateKey(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function getGaFromDateStr(dateStr) {
+      const parts = dateStr.split('-').map(Number);
+      const d = new Date(parts[0], parts[1] - 1, parts[2]);
+      const diff = Math.max(0, Math.floor((d - LMP_DATE) / 86400000));
+      return { days: diff, w: Math.floor(diff / 7), d: diff % 7, text: `${Math.floor(diff / 7)}周+${diff % 7}天` };
+    }
+
+    function renderOverview() {
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diff = Math.max(0, Math.floor((today - LMP_DATE) / 86400000));
+      const w = Math.floor(diff / 7);
+      const d = diff % 7;
+      const left = Math.ceil((EDD_DATE - today) / 86400000);
+      const pct = Math.max(1, Math.min(100, (diff / 280) * 100));
+
+      let stage = '孕早期 · 神经管闭合与器官分化期';
+      if (diff >= 196) stage = '孕晚期 · 体重冲刺与待产期（注意数胎动）';
+      else if (diff >= 98) stage = '孕中期 · 黄金舒适期（重点补铁控糖）';
+
+      document.getElementById('hero-ga').textContent = `孕 ${w} 周 + ${d} 天`;
+      document.getElementById('hero-stage').textContent = stage;
+      document.getElementById('hero-countdown').textContent = left >= 0 ? `还有 ${left} 天` : `已满预产期 ${Math.abs(left)} 天`;
+      document.getElementById('hero-pct').textContent = `全孕期进度 ${pct.toFixed(1)}%（第 ${diff} / 280 天）`;
+      document.getElementById('hero-bar').style.width = `${pct.toFixed(1)}%`;
+
+      // Closest baby size description
+      const sizeKeys = Object.keys(BABY_SIZES).map(Number).sort((a, b) => a - b);
+      let matchedKey = sizeKeys[0];
+      for (const k of sizeKeys) { if (w >= k) matchedKey = k; }
+      document.getElementById('hero-baby-size').textContent = `👶 宝宝当前状态：约 ${BABY_SIZES[matchedKey]}`;
+
+      // Latest weight & BMI summary
+      const sortedLogs = [...(state.weightLogs || [])].sort((a, b) => a.date.localeCompare(b.date));
+      const latestW = sortedLogs.length ? sortedLogs[sortedLogs.length - 1].weight : state.profile.preWeightKg;
+      const bmiInfo = calcBmiTargets(state.profile.heightCm, state.profile.preWeightKg);
+      document.getElementById('ov-weight').textContent = `${Number(latestW).toFixed(1)} kg`;
+      document.getElementById('ov-bmi').textContent = `${bmiInfo.bmi.toFixed(1)} ${bmiInfo.shortCat}`;
+      document.getElementById('ov-gain').textContent = `${bmiInfo.minGain}～${bmiInfo.maxGain} kg`;
+
+      // Today's habit checklist
+      const todayKey = formatDateKey(today);
+      document.getElementById('today-date-label').textContent = todayKey;
+      const todayHabits = state.dailyHabits[todayKey] || {};
+      const hBox = document.getElementById('habit-list');
+      hBox.innerHTML = DAILY_HABITS.map(h => {
+        const ck = !!todayHabits[h.id];
+        return `
+          <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;font-size:12.5px;padding:7px 10px;border-radius:9px;background:var(--bg-subtle);border:1px solid var(--border);${ck ? 'opacity:0.65;text-decoration:line-through;' : ''}">
+            <input type="checkbox" data-hid="${h.id}" ${ck ? 'checked' : ''} style="width:16px;height:16px;margin-top:2px;accent-color:var(--primary);flex-shrink:0;" />
+            <span>${h.label}</span>
+          </label>
+        `;
+      }).join('');
+      hBox.querySelectorAll('input[data-hid]').forEach(cb => {
+        cb.addEventListener('change', e => {
+          if (!state.dailyHabits[todayKey]) state.dailyHabits[todayKey] = {};
+          state.dailyHabits[todayKey][e.target.dataset.hid] = e.target.checked;
+          renderOverview();
+          saveState('今日营养打卡已更新');
+        });
+      });
+
+      // Next upcoming checkup
+      const next = CHECKUPS.find(c => !state.checkups[c.id]) || CHECKUPS[CHECKUPS.length - 1];
+      document.getElementById('next-checkup-box').innerHTML = `
+        <div class="alert" style="display:grid;gap:6px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <strong style="font-size:14px;">${next.title}</strong>
+            <span class="badge b-primary num">${next.date} (${next.wd}) · ${next.ga}</span>
+          </div>
+          <div class="muted" style="font-size:12px;">窗口：${next.win}</div>
+          <div style="font-size:12.5px;"><strong>核心必查：</strong>${next.must}</div>
+          <div style="font-size:12px;color:var(--amber);"><strong>💡 贴士：</strong>${next.tip}</div>
+        </div>
+      `;
+    }
+
+    // ---- Tab 2: Food Taboos ----
+    let currentFCat = 'all';
+    let foodQuery = '';
+    function renderFoods() {
+      const q = foodQuery.trim().toLowerCase();
+      const filtered = FOODS.filter(f => {
+        if (currentFCat !== 'all' && f.cat !== currentFCat) return false;
+        if (q && !(f.name.toLowerCase().includes(q) || f.kw.toLowerCase().includes(q) || f.reason.toLowerCase().includes(q) || f.tag.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      const grid = document.getElementById('food-grid');
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card muted" style="grid-column:1/-1;text-align:center;">未搜到“${foodQuery}”，通用安全原则：<strong>无酒精、100%全熟、巴氏杀菌、非活血中药、干净新鲜现做</strong>即可安心适量吃。</div>`;
+        return;
+      }
+      const badgeMap = {
+        ban: ['b-red', '🔴 绝对禁碰'],
+        herb: ['b-purple', '🟣 药材/滋补雷区'],
+        limit: ['b-amber', '🟠 严格限量'],
+        safe: ['b-green', '🟢 辟谣可吃']
+      };
+      grid.innerHTML = filtered.map(f => {
+        const [bCls, bTxt] = badgeMap[f.cat];
+        return `
+          <div class="food-card lv-${f.cat}">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+              <h4 style="font-size:14.5px;">${f.name}</h4>
+              <span class="badge ${bCls}">${bTxt}</span>
+            </div>
+            <div><span class="badge b-subtle">${f.tag}</span></div>
+            <p class="muted" style="font-size:12.5px;">${f.reason}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ---- Tab 3: Nutrients & Portions ----
+    let currentNCat = 'all';
+    let currentNTri = 't1';
+    let nutQuery = '';
+    let currentPTri = 't1';
+
+    function renderNutrients() {
+      const q = nutQuery.trim().toLowerCase();
+      const rows = NUTRIENTS.filter(n => {
+        if (currentNCat !== 'all' && n.cat !== currentNCat) return false;
+        if (q && !(n.name.toLowerCase().includes(q) || n.plan.toLowerCase().includes(q) || n.nm.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      const tbody = document.getElementById('nut-tbody');
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;padding:24px;" class="muted">无匹配项</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = rows.map(n => `
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">${n.name}</td>
+          <td class="num ${currentNTri === 't1' ? 'hl-col' : ''}" style="white-space:nowrap;">${n.t1}</td>
+          <td class="num ${currentNTri === 't2' ? 'hl-col' : ''}" style="white-space:nowrap;">${n.t2}</td>
+          <td class="num ${currentNTri === 't3' ? 'hl-col' : ''}" style="white-space:nowrap;">${n.t3}</td>
+          <td class="num" style="white-space:nowrap;font-weight:600;">${n.nm}</td>
+          <td class="num muted" style="white-space:nowrap;">${n.ul}</td>
+          <td style="min-width:230px;">${n.plan}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderPortions() {
+      const items = PORTIONS[currentPTri] || PORTIONS.t1;
+      document.getElementById('portion-cards').innerHTML = items.map(p => `
+        <div class="alert" style="display:grid;gap:4px;">
+          <div style="font-weight:700;font-size:13px;">${p.title}</div>
+          <div class="num" style="font-weight:800;font-size:14px;color:var(--primary);">${p.val}</div>
+          <div class="muted" style="font-size:12px;line-height:1.45;">${p.tip}</div>
+        </div>
+      `).join('');
+    }
+
+    // ---- Tab 4: Prenatal Calendar ----
+    let currentCStage = 'all';
+    function renderCalendar() {
+      const doneCount = CHECKUPS.filter(c => state.checkups[c.id]).length;
+      document.getElementById('cal-progress-badge').textContent = `已完成 ${doneCount} / ${CHECKUPS.length}`;
+
+      const list = CHECKUPS.filter(c => currentCStage === 'all' || c.stage === currentCStage);
+      const container = document.getElementById('checkup-list');
+      container.innerHTML = list.map(c => {
+        const done = !!state.checkups[c.id];
+        const note = state.checkupNotes[c.id] || '';
+        const stTxt = c.stage === 't1' ? '孕早期' : (c.stage === 't2' ? '孕中期' : '孕晚期');
+        return `
+          <div class="check-card ${done ? 'done' : ''}">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px;">
+              <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;">
+                <input type="checkbox" data-cid="${c.id}" ${done ? 'checked' : ''} style="width:18px;height:18px;margin-top:3px;accent-color:var(--primary);flex-shrink:0;" />
+                <div>
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <span style="font-size:15px;font-weight:700;${done ? 'text-decoration:line-through;' : ''}">${c.title}</span>
+                    <span class="badge b-subtle">${stTxt}</span>
+                  </div>
+                  <div class="muted" style="font-size:12px;margin-top:2px;">医学窗口：${c.win}</div>
+                </div>
+              </label>
+              <div style="text-align:right;">
+                <div class="num" style="font-size:14.5px;font-weight:800;color:var(--primary);">推荐日：${c.date} (${c.wd})</div>
+                <div class="muted num" style="font-size:12px;">${c.ga}</div>
+              </div>
+            </div>
+
+            <div class="chips" style="margin-top:10px;">
+              ${c.tags.map(t => `<span class="badge ${t.includes('⚠️') ? 'b-red' : 'b-primary'}">${t}</span>`).join('')}
+            </div>
+
+            <div class="grid-2" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:12.5px;gap:8px;">
+              <div><strong>必查项目：</strong><span class="muted">${c.must}</span></div>
+              <div><strong>备查/可选：</strong><span class="muted">${c.opt}</span></div>
+            </div>
+
+            <div class="alert alert-amber" style="margin-top:10px;font-size:12px;padding:8px 11px;">
+              <strong>💡 实操提醒：</strong>${c.tip}
+            </div>
+
+            <div style="margin-top:8px;">
+              <input type="text" data-cnote="${c.id}" value="${note.replace(/"/g, '&quot;')}" placeholder="✏️ 记录本次产检结果 / B超数值 / 医生下次嘱咐（输入自动保存）" style="font-size:12px;padding:7px 10px;" />
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      container.querySelectorAll('input[data-cid]').forEach(cb => {
+        cb.addEventListener('change', e => {
+          state.checkups[e.target.dataset.cid] = e.target.checked;
+          renderCalendar();
+          renderOverview();
+          saveState(e.target.checked ? '已打卡产检节点' : '已取消打卡');
+        });
+      });
+
+      container.querySelectorAll('input[data-cnote]').forEach(inp => {
+        inp.addEventListener('change', e => {
+          state.checkupNotes[e.target.dataset.cnote] = e.target.value;
+          saveState('产检备注已保存');
+        });
+      });
+    }
+
+    // ---- Tab 5: Weight & BMI Calculator + SVG Corridor Chart ----
+    function calcBmiTargets(hCm, preKg) {
+      const h = Math.max(140, Math.min(200, Number(hCm) || 163));
+      const w = Math.max(35, Math.min(130, Number(preKg) || 58.4));
+      const bmi = w / Math.pow(h / 100, 2);
+      if (bmi < 18.5) {
+        return { bmi, shortCat: '偏瘦', fullCat: '低体重 (<18.5)', minGain: 11.0, maxGain: 16.0, rate: 0.46, minRate: 0.37, maxRate: 0.56 };
+      } else if (bmi < 24.0) {
+        return { bmi, shortCat: '正常', fullCat: '正常体重 (18.5–23.9)', minGain: 8.0, maxGain: 14.0, rate: 0.37, minRate: 0.26, maxRate: 0.48 };
+      } else if (bmi < 28.0) {
+        return { bmi, shortCat: '超重', fullCat: '超重 (24.0–27.9)', minGain: 7.0, maxGain: 11.0, rate: 0.30, minRate: 0.22, maxRate: 0.37 };
+      }
+      return { bmi, shortCat: '肥胖', fullCat: '肥胖 (≥28.0)', minGain: 5.0, maxGain: 9.0, rate: 0.22, minRate: 0.15, maxRate: 0.30 };
+    }
+
+    function renderWeightTab() {
+      const h = state.profile.heightCm;
+      const pre = state.profile.preWeightKg;
+      const pal = Number(state.profile.activityLevel) || 1700;
+      document.getElementById('inp-height').value = h;
+      document.getElementById('inp-preweight').value = pre;
+      document.getElementById('inp-pal').value = String(pal);
+
+      const info = calcBmiTargets(h, pre);
+      document.getElementById('weight-summary-box').innerHTML = `
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:6px;">
+          <span>孕前 BMI：<strong class="num">${info.bmi.toFixed(1)} kg/m² · ${info.fullCat}</strong></span>
+          <span>每日热量目标：<strong class="num">${pal} / ${pal + 250} / ${pal + 400} kcal</strong> (早/中/晚)</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px;">
+          <div>• 孕早期 (0–13⁺⁶周) 增重：<strong class="num">0 ～ 2.0 kg</strong>（目标 ${pre.toFixed(1)}～${(pre + 2).toFixed(1)} kg）</div>
+          <div>• 孕中晚每周推荐增速：<strong class="num">${info.rate} kg/周</strong>（范围 ${info.minRate}～${info.maxRate}）</div>
+          <div>• 全孕期总增重范围：<strong class="num">${info.minGain} ～ ${info.maxGain} kg</strong></div>
+          <div>• 40周足月理想体重：<strong class="num">${(pre + info.minGain).toFixed(1)} ～ ${(pre + info.maxGain).toFixed(1)} kg</strong></div>
+        </div>
+      `;
+
+      // Render log list
+      const logs = [...(state.weightLogs || [])].sort((a, b) => b.date.localeCompare(a.date));
+      const logBox = document.getElementById('weight-log-list');
+      logBox.innerHTML = logs.map(l => {
+        const diff = (Number(l.weight) - pre).toFixed(1);
+        const sign = diff >= 0 ? '+' : '';
+        return `
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-radius:8px;background:var(--bg-subtle);border:1px solid var(--border);gap:8px;">
+            <div>
+              <strong class="num">${l.date}</strong> <span class="badge b-subtle num">${l.week || ''}</span>
+              <span class="muted" style="margin-left:4px;">${l.note || ''}</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;white-space:nowrap;">
+              <strong class="num">${Number(l.weight).toFixed(1)} kg</strong>
+              <span class="badge b-primary num">${sign}${diff} kg</span>
+              <button class="btn btn-sm" data-delw="${l.id}" style="padding:2px 7px;">×</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      logBox.querySelectorAll('button[data-delw]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.weightLogs = state.weightLogs.filter(x => x.id !== btn.dataset.delw);
+          renderWeightTab();
+          renderOverview();
+          saveState('已删除体重记录');
+        });
+      });
+
+      renderWeightChart(pre, info);
+    }
+
+    function renderWeightChart(pre, info) {
+      const W = 760, H = 260, padL = 46, padR = 20, padT = 18, padB = 34;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const minY = Math.floor(pre - 2);
+      const maxY = Math.ceil(pre + info.maxGain + 3);
+      const xOf = wk => padL + (wk / 40) * plotW;
+      const yOf = kg => padT + plotH - ((kg - minY) / (maxY - minY)) * plotH;
+
+      // Safe corridor polygon points (0w -> 13w -> 40w)
+      const up0 = [xOf(0), yOf(pre + 0.5)];
+      const up13 = [xOf(13), yOf(pre + 2.0)];
+      const up40 = [xOf(40), yOf(pre + info.maxGain)];
+      const lo40 = [xOf(40), yOf(pre + info.minGain)];
+      const lo13 = [xOf(13), yOf(pre + 0.0)];
+      const lo0 = [xOf(0), yOf(pre - 0.5)];
+      const polyPts = [up0, up13, up40, lo40, lo13, lo0].map(p => p.join(',')).join(' ');
+
+      // Grid lines
+      let grids = '';
+      for (let wk = 0; wk <= 40; wk += 4) {
+        const x = xOf(wk);
+        grids += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="var(--border)" stroke-dasharray="3,3" />`;
+        grids += `<text x="${x}" y="${H - 10}" fill="var(--muted)" font-size="12" text-anchor="middle">${wk}周</text>`;
+      }
+      const stepKg = Math.max(2, Math.round((maxY - minY) / 5));
+      for (let kg = minY; kg <= maxY; kg += stepKg) {
+        const y = yOf(kg);
+        grids += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" />`;
+        grids += `<text x="${padL - 6}" y="${y + 4}" fill="var(--muted)" font-size="12" text-anchor="end">${kg}kg</text>`;
+      }
+
+      // User logged points
+      const pts = [...(state.weightLogs || [])]
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .map(l => {
+          const ga = getGaFromDateStr(l.date);
+          const wk = Math.min(41, ga.days / 7);
+          return { x: xOf(wk), y: yOf(Number(l.weight)), label: `${Number(l.weight).toFixed(1)}kg` };
+        });
+
+      const linePath = pts.length > 1 ? `<polyline fill="none" stroke="var(--primary)" stroke-width="2.5" points="${pts.map(p => `${p.x},${p.y}`).join(' ')}" />` : '';
+      const circles = pts.map(p => `
+        <circle cx="${p.x}" cy="${p.y}" r="4.5" fill="var(--primary)" stroke="var(--card)" stroke-width="1.5" />
+        <text x="${p.x}" y="${p.y - 8}" fill="var(--primary)" font-size="12" font-weight="700" text-anchor="middle">${p.label}</text>
+      `).join('');
+
+      document.getElementById('weight-chart-wrap').innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:560px;height:auto;display:block;">
+          ${grids}
+          <polygon points="${polyPts}" fill="rgba(21, 128, 61, 0.16)" stroke="rgba(21, 128, 61, 0.45)" stroke-width="1.2" />
+          ${linePath}
+          ${circles}
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // 4. BUILT-IN .ICS CALENDAR DOWNLOADER (RFC 5545)
+    // =========================================================================
+    function downloadICS() {
+      const events = [
+        ['baby-00', '20261228', '20261229', '【第0次产检】早孕确认B超（孕7周+0天）', '确认宫内孕、胎心胎芽；见胎心后立刻预约春节前NT超声！', 3],
+        ['baby-rem-nt', '20270104', '20270105', '⚠️【立即抢号】预约春节前NT超声与建档（孕8周）', 'NT窗口(1.25-2.14)正撞2027春节(2.5除夕-2.13)！务必锁定2月1日左右的NT号！', 1],
+        ['baby-01', '20270201', '20270202', '【第1次产检】建档全套抽血 + NT超声（孕12周+0天｜春节前）', '必须空腹8-12小时！带早餐证件；查NT+建档抽血+可选无创DNA。', 5],
+        ['baby-t2', '20270215', '20270216', '🌿【进入孕中期】热量+250kcal·饮水+300mL（孕14周）', '重点吃瘦肉鸭血海鱼、奶500mL、全熟鸡蛋补胆碱。', 1],
+        ['baby-02', '20270308', '20270309', '【第2次产检】中期唐筛/NIPT随访（孕17周｜现场约大排畸!）', '常规产检+中唐或解读无创报告；务必现场约好4月中旬大排畸！', 3],
+        ['baby-03', '20270415', '20270416', '【第3次产检】胎儿系统超声/大排畸（孕22周+3天）', '无需空腹憋尿，穿分体衣裤，随身带巧克力助胎宝配合翻身。', 5],
+        ['baby-04', '20270511', '20270512', '【第4次产检】75g OGTT糖耐量试验（孕26周+1天）', '严格空腹8-14h，抽3次血，带好面包牛奶抽完垫肚子；建议同查铁蛋白。', 5],
+        ['baby-t3', '20270524', '20270525', '☀️【进入孕晚期】热量+400kcal·每日定时数胎动（孕28周）', '盛夏控盐<5g防水肿，每天早中晚数胎动！', 1],
+        ['baby-05', '20270611', '20270612', '【第5次产检】小排畸/生长发育超声（孕30周+4天）', '评估胎儿估重、胎位、羊水量及胎盘位置。', 3],
+        ['baby-06', '20270701', '20270702', '【第6次产检】孕晚期常规与生化复查（孕33周+3天）', '查血尿常规、水肿血压；若含肝功胆汁酸需空腹。', 3],
+        ['baby-07', '20270715', '20270716', '【第7次产检】GBS筛查 + 胎心监护NST（孕35周+3天）', '务必吃饱饭做NST！本周整理妥当待产包。', 3],
+        ['baby-08', '20270726', '20270727', '【第8次产检】37周足月全面评估（此后每周1次）', '正式足月！足月B超估重+脐血流+NST+评估顺产分娩方案。', 3],
+        ['baby-09', '20270802', '20270803', '【第9次产检】38周常规产检 + NST', '吃饱饭做胎心监护+尿常规。', 2],
+        ['baby-10', '20270809', '20270810', '【第10次产检】39周常规产检 + NST', '吃饱饭做胎心监护+关注见红/破水/规律宫缩信号。', 2],
+        ['baby-11', '20270816', '20270817', '🎉【预产期 / 第11次产检】40周预产期评估', 'B超查羊水胎盘 + NST，商定观察或催产时机。', 2],
+        ['baby-12', '20270823', '20270824', '【第12次产检】41周延期/住院引产评估（若未发动）', '带齐待产包与住院证件前往评估。', 2]
+      ];
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Baby Care Guide//CN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'X-WR-CALNAME:2026-2027 孕检日历（预产期2027-08-16）'
+      ];
+      events.forEach(([id, s, e, sum, desc, days]) => {
+        lines.push(
+          'BEGIN:VEVENT',
+          `UID:${id}@baby-guide.github.io`,
+          `DTSTAMP:${stamp}`,
+          `DTSTART;VALUE=DATE:${s}`,
+          `DTEND;VALUE=DATE:${e}`,
+          `SUMMARY:${sum}`,
+          `DESCRIPTION:${desc}`,
+          'BEGIN:VALARM',
+          'ACTION:DISPLAY',
+          `DESCRIPTION:${sum}`,
+          `TRIGGER:-P${days}DT0H0M0S`,
+          'END:VALARM',
+          'END:VEVENT'
+        );
+      });
+      lines.push('END:VCALENDAR');
+      const blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = '孕检日历_2026-2027.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast('已生成日历文件，打开即可导入系统日历');
+    }
+
+    // =========================================================================
+    // 5. NAVIGATION & EVENT LISTENERS
+    // =========================================================================
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('hidden', p.id !== `tab-${tabName}`));
+      document.querySelectorAll('#top-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('#mobile-tabs .dock-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    window.switchTab = switchTab;
+
+    document.querySelectorAll('[data-tab]').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Theme toggle
+    if (localStorage.getItem('baby_theme') === 'dark') document.documentElement.classList.add('dark');
+    document.getElementById('btn-theme').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('baby_theme', isDark ? 'dark' : 'light');
+    });
+
+    // ICS export
+    document.getElementById('btn-ics-top').addEventListener('click', downloadICS);
+    document.getElementById('btn-ics-cal').addEventListener('click', downloadICS);
+
+    // Food filter & search
+    document.getElementById('food-search').addEventListener('input', e => { foodQuery = e.target.value; renderFoods(); });
+    document.querySelectorAll('#food-cat-chips .chip').forEach(ch => {
+      ch.addEventListener('click', () => {
+        currentFCat = ch.dataset.fcat;
+        document.querySelectorAll('#food-cat-chips .chip').forEach(c => c.classList.toggle('active', c === ch));
+        renderFoods();
+      });
+    });
+
+    // Nutrient filter & search
+    document.getElementById('nut-search').addEventListener('input', e => { nutQuery = e.target.value; renderNutrients(); });
+    document.querySelectorAll('#nut-cat-chips .chip').forEach(ch => {
+      ch.addEventListener('click', () => {
+        currentNCat = ch.dataset.ncat;
+        document.querySelectorAll('#nut-cat-chips .chip').forEach(c => c.classList.toggle('active', c === ch));
+        renderNutrients();
+      });
+    });
+    document.querySelectorAll('#nut-tri-chips .chip').forEach(ch => {
+      ch.addEventListener('click', () => {
+        currentNTri = ch.dataset.ntri;
+        document.querySelectorAll('#nut-tri-chips .chip').forEach(c => c.classList.toggle('active', c === ch));
+        renderNutrients();
+      });
+    });
+
+    // Portion trimester switch
+    document.querySelectorAll('#portion-chips .chip').forEach(ch => {
+      ch.addEventListener('click', () => {
+        currentPTri = ch.dataset.ptri;
+        document.querySelectorAll('#portion-chips .chip').forEach(c => c.classList.toggle('active', c === ch));
+        renderPortions();
+      });
+    });
+
+    // Calendar stage filter
+    document.querySelectorAll('#cal-chips .chip').forEach(ch => {
+      ch.addEventListener('click', () => {
+        currentCStage = ch.dataset.cstage;
+        document.querySelectorAll('#cal-chips .chip').forEach(c => c.classList.toggle('active', c === ch));
+        renderCalendar();
+      });
+    });
+
+    // Weight profile inputs
+    ['inp-height', 'inp-preweight', 'inp-pal'].forEach(id => {
+      document.getElementById(id).addEventListener('change', () => {
+        state.profile.heightCm = parseFloat(document.getElementById('inp-height').value) || 163;
+        state.profile.preWeightKg = parseFloat(document.getElementById('inp-preweight').value) || 58.4;
+        state.profile.activityLevel = parseInt(document.getElementById('inp-pal').value, 10) || 1700;
+        renderWeightTab();
+        renderOverview();
+        saveState('身高与基准体重已保存');
+      });
+    });
+
+    document.getElementById('log-date').value = formatDateKey(new Date());
+    document.getElementById('btn-add-weight').addEventListener('click', () => {
+      const d = document.getElementById('log-date').value;
+      const w = parseFloat(document.getElementById('log-weight').value);
+      const n = document.getElementById('log-note').value.trim();
+      if (!d || isNaN(w) || w < 35 || w > 150) {
+        showToast('请输入有效的测量日期与体重数值');
+        return;
+      }
+      const ga = getGaFromDateStr(d);
+      state.weightLogs.push({ id: 'w-' + Date.now(), date: d, week: ga.text, weight: w, note: n });
+      document.getElementById('log-weight').value = '';
+      document.getElementById('log-note').value = '';
+      renderWeightTab();
+      renderOverview();
+      saveState('体重打卡已记录');
+    });
+
+    // GitHub sync form
+    function renderGhForm() {
+      document.getElementById('gh-owner').value = ghCfg.owner || '';
+      document.getElementById('gh-repo').value = ghCfg.repo || '';
+      document.getElementById('gh-branch').value = ghCfg.branch || 'main';
+      document.getElementById('gh-token').value = ghCfg.token || '';
+    }
+
+    document.getElementById('btn-gh-save-push').addEventListener('click', async () => {
+      ghCfg = {
+        owner: document.getElementById('gh-owner').value.trim(),
+        repo: document.getElementById('gh-repo').value.trim(),
+        branch: document.getElementById('gh-branch').value.trim() || 'main',
+        token: document.getElementById('gh-token').value.trim()
+      };
+      localStorage.setItem(LOCAL_GH_KEY, JSON.stringify(ghCfg));
+      await pushStateToGitHub(true);
+    });
+
+    document.getElementById('btn-gh-pull').addEventListener('click', async () => {
+      ghCfg.owner = document.getElementById('gh-owner').value.trim();
+      ghCfg.repo = document.getElementById('gh-repo').value.trim();
+      ghCfg.branch = document.getElementById('gh-branch').value.trim() || 'main';
+      ghCfg.token = document.getElementById('gh-token').value.trim();
+      localStorage.setItem(LOCAL_GH_KEY, JSON.stringify(ghCfg));
+      await pullStateFromGitHub(false);
+    });
+
+    // Export & Import JSON backup
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `孕期管家备份_${formatDateKey(new Date())}.json`;
+      a.click();
+    });
+
+    document.getElementById('inp-import-json').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const imported = JSON.parse(ev.target.result);
+          state = Object.assign({}, DEFAULT_STATE, imported);
+          saveState('备份导入成功');
+          renderAll();
+        } catch (err) { showToast('JSON 文件格式有误'); }
+      };
+      reader.readAsText(file);
+    });
+
+    function renderAll() {
+      renderOverview();
+      renderFoods();
+      renderNutrients();
+      renderPortions();
+      renderCalendar();
+      renderWeightTab();
+      renderGhForm();
+    }
+
+    renderAll();
+    tryFetchInitialRemoteState();
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18T09:55:00-08:00",
+  "profile": {
+    "age": 28,
+    "lmp": "2026-11-09",
+    "edd": "2027-08-16",
+    "heightCm": 163,
+    "preWeightKg": 58.4,
+    "activityLevel": 1700,
+    "supplement": "Nature Made Prenatal Folic Acid + DHA (橙子味 150粒 · 每日1粒)",
+    "traits": [
+      "无乳糖不耐受",
+      "无海鲜过敏",
+      "非素食",
+      "无甲状腺病史",
+      "无贫血病史"
+    ]
+  },
+  "checkups": {},
+  "checkupNotes": {},
+  "dailyHabits": {},
+  "weightLogs": [
+    {
+      "id": "w-init",
+      "date": "2026-12-18",
+      "week": "5周+4天",
+      "weight": 58.4,
+      "note": "测出怀孕次日基准体重"
+    }
+  ]
+}
