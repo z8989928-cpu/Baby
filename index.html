@@ -313,10 +313,51 @@
       transition: opacity 0.25s;
     }
     .toast.show { opacity: 1; }
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+    }
   </style>
 </head>
 <body>
   <div id="toast" class="toast">已保存</div>
+
+  <!-- Smart iPhone / Mac Calendar Import Modal -->
+  <div id="ics-modal" class="modal-mask hidden">
+    <div class="modal-box stack" style="gap:12px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="font-size:16px;">📅 添加 18 条产检与提醒到手机/电脑日历</h3>
+        <button class="btn btn-sm" id="btn-ics-close">关闭</button>
+      </div>
+      <div id="wx-ics-warn" class="alert alert-red hidden" style="font-size:12px;">
+        ⚠️ 检测到当前在<strong>微信内置浏览器</strong>中，微信会拦截苹果日历唤起！请点击右上角 <strong>···</strong> 选择 <strong>「在默认浏览器(Safari)中打开」</strong> 后再点击下方按钮。
+      </div>
+      <a href="./prenatal.ics" class="btn btn-primary" style="width:100%;justify-content:flex-start;padding:11px 14px;text-align:left;">
+        <span>📱 <strong>iPhone / iPad 直接导入（最推荐）</strong><br/><span style="font-weight:400;font-size:11.5px;opacity:0.92;">在 Safari 点此直接弹出苹果日历 → 点右上角「全部添加」（自带提前1~5天弹窗提醒）</span></span>
+      </a>
+      <a href="webcal://z8989928-cpu.github.io/Baby/prenatal.ics" class="btn" style="width:100%;justify-content:flex-start;padding:11px 14px;text-align:left;">
+        <span>🔔 <strong>一键拉起苹果「日历」App 订阅</strong><br/><span class="muted" style="font-weight:400;font-size:11.5px;">iPhone / Mac 自动跳进日历 App 点「订阅」，独立图层随时开关</span></span>
+      </a>
+      <button class="btn" id="btn-ics-blob" style="width:100%;justify-content:flex-start;padding:11px 14px;text-align:left;">
+        <span>💻 <strong>下载 .ics 文件到本地</strong><br/><span class="muted" style="font-weight:400;font-size:11.5px;">适合 Mac 双击导入 iCloud 日历、AirDrop 隔空投送给老婆或安卓日历导入</span></span>
+      </button>
+    </div>
+  </div>
 
   <div class="container">
     <!-- Top Header -->
@@ -332,7 +373,7 @@
         </p>
       </div>
       <div style="display:flex;gap:8px;align-items:center;">
-        <button class="btn btn-sm" id="btn-ics-top" title="导入手机苹果日历/系统日历">📅 导出产检日历(.ics)</button>
+        <button class="btn btn-sm" id="btn-ics-top" title="导入手机苹果日历/系统日历">📅 添加到iPhone日历</button>
         <button class="btn btn-sm" id="btn-theme" title="切换深浅色">🌗</button>
       </div>
     </div>
@@ -1620,7 +1661,13 @@
       document.body.appendChild(a);
       a.click();
       a.remove();
-      showToast('已生成日历文件，打开即可导入系统日历');
+      showToast('已下载 .ics 文件，打开即可导入系统日历');
+    }
+
+    function openIcsModal() {
+      const isWx = /MicroMessenger/i.test(navigator.userAgent || '');
+      document.getElementById('wx-ics-warn').classList.toggle('hidden', !isWx);
+      document.getElementById('ics-modal').classList.remove('hidden');
     }
 
     // =========================================================================
@@ -1645,9 +1692,14 @@
       localStorage.setItem('baby_theme', isDark ? 'dark' : 'light');
     });
 
-    // ICS export
-    document.getElementById('btn-ics-top').addEventListener('click', downloadICS);
-    document.getElementById('btn-ics-cal').addEventListener('click', downloadICS);
+    // ICS export modal
+    document.getElementById('btn-ics-top').addEventListener('click', openIcsModal);
+    document.getElementById('btn-ics-cal').addEventListener('click', openIcsModal);
+    document.getElementById('btn-ics-blob').addEventListener('click', downloadICS);
+    document.getElementById('btn-ics-close').addEventListener('click', () => document.getElementById('ics-modal').classList.add('hidden'));
+    document.getElementById('ics-modal').addEventListener('click', e => {
+      if (e.target.id === 'ics-modal') document.getElementById('ics-modal').classList.add('hidden');
+    });
 
     // Food filter & search
     document.getElementById('food-search').addEventListener('input', e => { foodQuery = e.target.value; renderFoods(); });
